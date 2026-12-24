@@ -109,9 +109,14 @@ function buildRibbonMesh(segments, opts) {
         vAlong = uv.y;
         vec3 toCam = normalize(cameraPosition - position);
         vec3 tanDir = normalize(aTangent);
+        vec3 camRight = normalize(vec3(viewMatrix[0][0], viewMatrix[1][0], viewMatrix[2][0]));
         vec3 sideVec = cross(tanDir, toCam);
         float len = length(sideVec);
-        sideVec = len > 1e-4 ? sideVec / len : vec3(1.0, 0.0, 0.0);
+        // Stabilize billboard twist when ribbon curls near the camera axis to prevent radial spoke fans.
+        sideVec = len > 0.12 ? sideVec / len : camRight;
+        if (dot(sideVec, camRight) < 0.0) sideVec = -sideVec;
+        float twistBlend = smoothstep(0.08, 0.38, len);
+        sideVec = normalize(mix(camRight, sideVec, twistBlend));
         vec3 worldPos = position + sideVec * (aSide * aWidth);
         vec4 mvPosition = modelViewMatrix * vec4(worldPos, 1.0);
         gl_Position = projectionMatrix * mvPosition;

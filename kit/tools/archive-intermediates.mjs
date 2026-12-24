@@ -96,10 +96,10 @@ if (INCLUDE_FRAMES) {
   if (fs.existsSync(projRoot)) {
     for (const ent of fs.readdirSync(projRoot, { withFileTypes: true })) {
       if (!ent.isDirectory()) continue;
-      const outDir = path.join(projRoot, ent.name, 'out');
-      const mp4s = findMp4s(outDir);
+      const pDir = path.join(projRoot, ent.name);
+      const mp4s = findMp4s(pDir);
       if (!mp4s.length) continue;
-      findFrameDirs(outDir, mp4s[0]);
+      findFrameDirs(pDir, mp4s[0]);
     }
   }
   frameDirs.sort((a, b) => b.size - a.size);
