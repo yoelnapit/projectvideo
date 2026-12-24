@@ -179,6 +179,14 @@ if (!fs.existsSync(scenePath)) {
     warnings.push('Radial-gradient sprite smoke detected — prefer vfx-smoke.js (createSmokeRibbon / createSmokePlume) to avoid dotted beads and cone plumes');
   }
 
+  // Anti-robotic seated/reach acting checks (prevents 1-frame finger snaps & uncoordinated crane arms)
+  if (/\?\s*HAND_PRESETS\.\w+\s*:/.test(combined)) {
+    errors.push('Hard boolean snap to HAND_PRESETS detected (e.g. `w > 0.3 ? HAND_PRESETS.holdCup : ...`) — use lerpFingers() or planReachActing() for smooth staggered motion');
+  }
+  if (/\breachWrist\s*\(/.test(combined) && !/\bplanReachActing\s*\(/.test(combined) && !/\blerpFingers\s*\(/.test(combined)) {
+    warnings.push('reachWrist() called without planReachActing() or lerpFingers() — ensure head/eyes lead, torso leans, and fingers ease smoothly');
+  }
+
   // Warn when custom sky/ocean ShaderMaterial misses userData.sky = true (causes black ink band over horizon/smoke in finish.js)
   if (/\b(skyGeo|skyMat|oceanGeo|oceanMat)\b/.test(combined) && !/userData\.sky\s*=\s*true/.test(combined) && !/\bcreateWaterSurface\s*\(/.test(combined)) {
     warnings.push('Custom sky/ocean geometry detected without userData.sky = true — finish.js may draw a dark ink band across the horizon/smoke');

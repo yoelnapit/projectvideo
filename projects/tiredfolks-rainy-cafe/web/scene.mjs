@@ -6,7 +6,7 @@ import { motionAudit, inspectMeshSet, inspectBlocking } from './stage-clearance.
 import { inspectLocomotion, inspectComposition } from './locomotion-audit.js';
 import { loadMocapClip, applyMocapOverlay } from './mocap-layer.js';
 import { loadPbrMaterial, applyWorldScaleUv } from './pbr-materials.js';
-import { seatContacts, inspectSeatedPose, seatedIdlePose } from './seated-rig.js';
+import { seatContacts, inspectSeatedPose, seatedIdlePose, planReachActing } from './seated-rig.js';
 import { createSmokeRibbon } from './vfx-smoke.js';
 import { createRain, createDustMotes, createLightShaft, createBokehLights } from './vfx-atmosphere.js';
 import { createPuddle } from './vfx-water.js';
@@ -266,13 +266,13 @@ function groundProp(obj, targetY = 0) {
 }
 
 const chair = chairG.scene;
-chair.position.set(0, 0, -0.24);
+chair.position.set(0, 0, -0.27);
 chair.rotation.y = 0;
 scene.add(chair);
 groundProp(chair, 0);
 
 const table = tableG.scene;
-table.position.set(0.0, 0, 0.56);
+table.position.set(0.0, 0, 0.625);
 scene.add(table);
 const tableBox = groundProp(table, 0);
 
@@ -469,7 +469,6 @@ const smooth = (x, a, b) => {
   const t = T.MathUtils.clamp((x - a) / (b - a), 0, 1);
   return t * t * (3 - 2 * t);
 };
-const envelope = (f, a, b, c, d) => smooth(f, a, b) * (1 - smooth(f, c, d));
 
 function stageFrame(frame) {
   const issues = [];
@@ -482,14 +481,14 @@ function stageFrame(frame) {
 
   const base = standingPose(bento, frame, { fps, index: 0, seed: timeline.seed });
   const mocap = applyMocapOverlay(base, idleClip, frame, fps, {
-    weight: 0.34,
+    weight: 0.42,
     fatigue: 0.40,
     speed: 0.50,
     loop: true,
   });
 
-  // Natural seated idle posture (hands tucked cleanly in lap — ZERO outward T-pose doll arms!)
-  const pose = seatedIdlePose(mocap, {
+  // Natural asymmetric seated posture (PRESERVES MoCap arm motion — never overwrites!)
+  const seated = seatedIdlePose(mocap, {
     restHeight: bento.bones.hips.userData.restHeight ?? 0.56,
     seatTop: 0.45,
     trouserClearance: 0.035,
@@ -499,35 +498,42 @@ function stageFrame(frame) {
     seconds,
     fatigue: 0.42,
   });
-  pose.blink = blinkAt(seconds, 0);
-  pose.yaw += -0.06 + 0.12 * Math.sin(seconds * 0.42);
-  pose.pitch += 0.06 + 0.03 * Math.cos(seconds * 0.36);
+  seated.blink = blinkAt(seconds, 0);
+  seated.yaw += -0.05 + 0.11 * Math.sin(seconds * 0.42);
+  seated.pitch += 0.05 + 0.03 * Math.cos(seconds * 0.36);
 
-  // Subtle right-hand reach toward the warm mug in Shot 2 (frames 138..246)
-  const reachW = envelope(frame, 138, 174, 212, 246);
-  if (reachW > 0.01) {
-    pose.arms.R = {
-      ...pose.arms.R,
-      raise: T.MathUtils.lerp(pose.arms.R.raise, 0.22, reachW),
-      out: T.MathUtils.lerp(pose.arms.R.out, 0.06, reachW),
-      swing: T.MathUtils.lerp(pose.arms.R.swing, 0.50, reachW),
-      bend: T.MathUtils.lerp(pose.arms.R.bend, 0.62, reachW),
-      fingers: reachW > 0.32 ? HAND_PRESETS.holdCup : pose.arms.R.fingers,
-    };
-  }
+  // Coordinated human reach in Shot 2: eyes/head glance down at coffee FIRST -> torso leans subtly
+  // -> opposite arm counterbalances -> staggered finger curl -> smooth C1 cubic-Bezier wristArc!
+  const reach = planReachActing(seated, {
+    frame,
+    startFrame: 140,
+    peakStart: 178,
+    peakEnd: 214,
+    endFrame: 254,
+    fps,
+    side: 'R',
+    leadFrames: 8,
+    torsoLean: 0.085,
+    headYaw: 0.08,
+    headPitch: 0.16,
+    targetFingers: HAND_PRESETS.holdCup,
+    armReach: { raise: 0.20, out: 0.05, swing: 0.48, bend: 0.64, turn: -0.28 },
+    holdBreath: 0.007,
+  });
 
-  const cued = actingCue(pose, timeline.acting['Bento-V15-0'], frame, fps);
+  const cued = actingCue(reach.pose, timeline.acting['Bento-V15-0'], frame, fps);
   issues.push(...solveBody(bento, drive, cued));
   bento.root.updateMatrixWorld(true);
 
-  if (reachW > 0.005) {
+  if (reach.armW > 0.004) {
     const startW = bento.bones.handR.getWorldPosition(new T.Vector3());
-    const mugRestTarget = new T.Vector3(mug.position.x + 0.055, tableBox.max.y + 0.115, mug.position.z - 0.06);
-    const pole = bento.root.localToWorld(new T.Vector3(0.42, 0.99, 0.10));
-    const tPos = smooth(reachW, 0.26, 0.90);
-    const liftT = smooth(reachW, 0.0, 0.32) * (1 - smooth(reachW, 0.85, 1.0));
-    const goal = startW.clone().lerp(mugRestTarget, tPos);
-    goal.y += liftT * 0.21;
+    const mugRestTarget = new T.Vector3(mug.position.x + 0.052, tableBox.max.y + 0.105, mug.position.z - 0.065);
+    const pole = bento.root.localToWorld(new T.Vector3(0.42, 0.96, 0.10));
+    const goal = reach.wristArc(startW, mugRestTarget, {
+      clearY: tableBox.max.y + 0.13,
+      arcOut: 0.095,
+      arcUp: 0.145,
+    });
     issues.push(...reachWrist(bento, 'R', goal, pole, 0.105));
     bento.root.updateMatrixWorld(true);
   }
