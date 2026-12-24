@@ -1,0 +1,8 @@
+# The Wobbly Table V6 | Tiredfolks
+Fresh native ProjectVideo render of the retained V5 project. V5, canonical Bento V7 and current global engine/skill are read-only sources for this production. No previous rendered frames reused.
+
+The original 394-frame, 30 fps edit and contact choreography remain: loaded table rocks, yellow shim visibly slides under the short leg, the palm tests the fixed table, Bento sits and braces as the chair rocks while the table stays put. Holds eye movement and dry reaction rather than adding speech. The existing V5 SoftPeach triangle partition removes only the legacy hands, retaining the original face and neck, and the ending keeps the restrained slight chin/down-eye direction. Editable staging lives in web.
+
+Updates versus V5: fresh staging from live kit (15 changed/new native JavaScript modules, including the new film-light and mouth-surface implementations), warm side window with amberInterior LUT at 0.57 and native static floor/counter/wall bounce, eye/brow/lip curves driven by the single current mouth surface, no second direct face transform. 1080p audit readout and source parity in work; measured mesh contact tolerances in contact-metrics.json, decoded frame boards and original Foley receipts alongside.
+
+Foley: florian_reinke, Fist Knock on Wooden Table, CC0, https://freesound.org/people/florian_reinke/sounds/63535/ ; jashngooyen, Wooden Chair Creak, CC0, https://freesound.org/people/jashngooyen/sounds/556763/. These are existing recordings and matching sound placements; unmatched steps stay silent. No narration, on-screen script, music, paid tools, publication or separate Codex task.

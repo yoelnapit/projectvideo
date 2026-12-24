@@ -1,0 +1,42 @@
+{
+  "title": "My Brain Works the Night Shift: The Wave",
+  "brand": "tiredfolks",
+  "fps": 30,
+  "frames": 330,
+  "seed": 1289,
+  "mood": "golden",
+  "design": "original",
+  "style": "anime-3d",
+  "cast": [
+    "Bento-V4.glb",
+    "Ari.glb",
+    "Hana.glb"
+  ],
+  "revision": 3,
+  "shots": [
+    {
+      "start": 0,
+      "end": 106,
+      "direction": {
+        "intent": "establish"
+      },
+      "beat": "Over Bento's shoulder, Ari's wave appears meant for Bento."
+    },
+    {
+      "start": 106,
+      "end": 218,
+      "direction": {
+        "intent": "reveal"
+      },
+      "beat": "On the same screen axis Ari walks through, then nods at Hana; she returns the greeting."
+    },
+    {
+      "start": 218,
+      "end": 330,
+      "direction": {
+        "intent": "reaction"
+      },
+      "beat": "Bento's smile goes; he drops his hand, looks down and turns away."
+    }
+  ]
+}

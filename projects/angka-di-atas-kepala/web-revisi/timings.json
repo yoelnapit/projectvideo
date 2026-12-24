@@ -1,0 +1,194 @@
+{
+  "id": {
+    "fps": 30,
+    "frames": 2061,
+    "duration": 68.698,
+    "scenes": [
+      {
+        "id": 1,
+        "start": 0,
+        "end": 150,
+        "startSec": 0.0,
+        "endSec": 5.0,
+        "text": "Bagaimana kalau kau bisa melihat berapa kali lagi kau akan bertemu seseorang?"
+      },
+      {
+        "id": 2,
+        "start": 150,
+        "end": 448,
+        "startSec": 5.0,
+        "endSec": 14.92,
+        "text": "Suatu pagi, seorang pemuda tiba-tiba melihat angka di atas kepala setiap orang. Angka itu menunjukkan berapa kali lagi mereka akan bertemu secara langsung."
+      },
+      {
+        "id": 3,
+        "start": 448,
+        "end": 718,
+        "startSec": 14.92,
+        "endSec": 23.94,
+        "text": "Di kantor, angka milik teman-temannya masih mencapai ratusan. Ia bahkan sempat tertawa melihat angka milik atasannya yang mencapai ribuan."
+      },
+      {
+        "id": 4,
+        "start": 718,
+        "end": 993,
+        "startSec": 23.94,
+        "endSec": 33.1,
+        "text": "Malamnya, ibunya menelepon lewat video. Seperti biasa, ia meminta anaknya pulang. Pemuda itu hampir menjawab bahwa ia sedang sibuk."
+      },
+      {
+        "id": 5,
+        "start": 993,
+        "end": 1170,
+        "startSec": 33.1,
+        "endSec": 39.0,
+        "text": "Sampai ia melihat angka di atas kepala ibunya. Tujuh."
+      },
+      {
+        "id": 6,
+        "start": 1170,
+        "end": 1400,
+        "startSec": 39.0,
+        "endSec": 46.68,
+        "text": "Selama ini, mereka tinggal berjauhan. Setiap kali ibunya meminta ia pulang, selalu ada alasan untuk menundanya."
+      },
+      {
+        "id": 7,
+        "start": 1400,
+        "end": 1517,
+        "startSec": 46.68,
+        "endSec": 50.56,
+        "text": "Malam itu, tanpa banyak berpikir, ia membeli tiket."
+      },
+      {
+        "id": 8,
+        "start": 1517,
+        "end": 1706,
+        "startSec": 50.56,
+        "endSec": 56.85,
+        "text": "Keesokan harinya, saat ibunya membuka pintu, angka itu berubah menjadi enam."
+      },
+      {
+        "id": 9,
+        "start": 1706,
+        "end": 1947,
+        "startSec": 56.85,
+        "endSec": 64.9,
+        "text": "Ibunya memeluknya, lalu bertanya kapan ia harus berangkat lagi. Kali ini, ia belum membeli tiket kembali ke kota."
+      },
+      {
+        "id": 10,
+        "start": 1947,
+        "end": 2061,
+        "startSec": 64.9,
+        "endSec": 68.698,
+        "text": ""
+      }
+    ],
+    "cues": {
+      "coffee_tick": 342,
+      "boss_enter": 572,
+      "phone_ring": 726,
+      "reveal_7": 1096,
+      "change_6": 1648,
+      "hug_start": 1712,
+      "phone_facedown": 1876
+    }
+  },
+  "en": {
+    "fps": 30,
+    "frames": 1841,
+    "duration": 61.359,
+    "scenes": [
+      {
+        "id": 1,
+        "start": 0,
+        "end": 160,
+        "startSec": 0.0,
+        "endSec": 5.35,
+        "text": "What if you could see how many times you'd meet someone before seeing them for the last time?"
+      },
+      {
+        "id": 2,
+        "start": 160,
+        "end": 433,
+        "startSec": 5.35,
+        "endSec": 14.42,
+        "text": "One morning, a young man woke up and started seeing numbers above everyone's heads. Each number showed how many more times they'd meet in person."
+      },
+      {
+        "id": 3,
+        "start": 433,
+        "end": 650,
+        "startSec": 14.42,
+        "endSec": 21.66,
+        "text": "At work, his friends still had hundreds of meetings left. He even laughed when he saw that his boss had thousands."
+      },
+      {
+        "id": 4,
+        "start": 650,
+        "end": 866,
+        "startSec": 21.66,
+        "endSec": 28.88,
+        "text": "That evening, his mum called. As usual, she asked when he was coming home. He was about to tell her he was busy."
+      },
+      {
+        "id": 5,
+        "start": 866,
+        "end": 1035,
+        "startSec": 28.88,
+        "endSec": 34.5,
+        "text": "Until he noticed the number above her head. Seven."
+      },
+      {
+        "id": 6,
+        "start": 1035,
+        "end": 1247,
+        "startSec": 34.5,
+        "endSec": 41.56,
+        "text": "They'd lived far apart for years. Whenever she asked him to visit, he always found a reason to put it off."
+      },
+      {
+        "id": 7,
+        "start": 1247,
+        "end": 1351,
+        "startSec": 41.56,
+        "endSec": 45.02,
+        "text": "That night, he booked a ticket without a second thought."
+      },
+      {
+        "id": 8,
+        "start": 1351,
+        "end": 1518,
+        "startSec": 45.02,
+        "endSec": 50.6,
+        "text": "The next morning, when his mum opened the door, the number changed to six."
+      },
+      {
+        "id": 9,
+        "start": 1518,
+        "end": 1718,
+        "startSec": 50.6,
+        "endSec": 57.26,
+        "text": "She hugged him and asked when he'd have to leave again. This time, he hadn't booked a ticket back to the city."
+      },
+      {
+        "id": 10,
+        "start": 1718,
+        "end": 1841,
+        "startSec": 57.26,
+        "endSec": 61.359,
+        "text": ""
+      }
+    ],
+    "cues": {
+      "coffee_tick": 342,
+      "boss_enter": 549,
+      "phone_ring": 662,
+      "reveal_7": 963,
+      "change_6": 1462,
+      "hug_start": 1528,
+      "phone_facedown": 1656
+    }
+  }
+}

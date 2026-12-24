@@ -1,0 +1,15 @@
+{
+  "sourceSha256": "86c17bd99ac7542ab990ae76991146112c7be3179830e2b332bcb3b9490214d6",
+  "v1Sha256": "9b9610eaa0c2a471e6b635671e5c5a249b31d43318ddfb07ab9802886117cef3",
+  "v2Sha256": "f3017ac51a624a69ca11bb6c58a516e6b40a806f389660bd2e3f62720aa86f3b",
+  "v3Sha256": "676269fcf45a0e3b503803479e1f366dedc12d764c39fcf30d43202bf3c15442",
+  "retainedBeforeFaceSculpt": 116946,
+  "redesignedFaceVertexCount": 46712,
+  "sweaterVertices": 41952,
+  "boneCount": 17,
+  "morphs": [
+    "Blink",
+    "Smile"
+  ],
+  "app": "5.1.2"
+}

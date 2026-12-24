@@ -1,0 +1,41 @@
+{
+  "fingerVertices": 7387,
+  "perDigit": [
+    2079,
+    1197,
+    1449,
+    1378,
+    1284
+  ],
+  "joints": 47,
+  "bodyStats": [
+    {
+      "name": "Bento black wool",
+      "adjusted": 11428,
+      "beforeD": 9734.363454610226,
+      "afterD": 9400.427322383737
+    },
+    {
+      "name": "Bento charcoal rib",
+      "adjusted": 0,
+      "beforeD": 958.0302822832018,
+      "afterD": 958.0350849456531
+    },
+    {
+      "name": "Bento washed indigo denim",
+      "adjusted": 1934,
+      "beforeD": 4828.757681682706,
+      "afterD": 4828.757700309157
+    }
+  ],
+  "gazeNames": [
+    "LookLeft",
+    "LookRight",
+    "LookUp",
+    "LookDown",
+    "TiredEyes",
+    "SquintLeft",
+    "SquintRight",
+    "EyesWide"
+  ]
+}

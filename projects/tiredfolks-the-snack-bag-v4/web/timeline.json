@@ -1,0 +1,45 @@
+{
+  "fps": 30,
+  "frames": 390,
+  "sceneContractRequired": true,
+  "seed": 499706,
+  "cast": [
+    "Bento-V7.glb"
+  ],
+  "style": "anime-3d",
+  "design": "original",
+  "set": "loft",
+  "mood": "golden",
+  "gravity": 9.81,
+  "aspect": "9:16",
+  "walks": {},
+  "acting": {},
+  "reactions": {},
+  "jumps": {},
+  "shots": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 33,
+      "direction": {
+        "intent": "insert"
+      }
+    },
+    {
+      "id": "strain-and-slip",
+      "start": 33,
+      "end": 235,
+      "direction": {
+        "intent": "reveal"
+      }
+    },
+    {
+      "id": "tired-reaction",
+      "start": 235,
+      "end": 390,
+      "direction": {
+        "intent": "reaction"
+      }
+    }
+  ]
+}

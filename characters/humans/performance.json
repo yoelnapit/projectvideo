@@ -1,0 +1,15 @@
+{
+  "Reza-V8": {"armScale":0.97,"posture":0.005,"headBias":-0.003,"energy":0.47,"fatigue":0.12},
+  "Bento-V15": {"armScale":0.93,"posture":0.014,"headBias":-0.009,"energy":0.38,"fatigue":0.22},
+  "Bento-V12": {"armScale":0.93,"posture":0.014,"headBias":-0.009,"energy":0.38,"fatigue":0.22},
+  "Reza-V9": {"armScale":0.95,"posture":0.010,"headBias":-0.004,"energy":0.44,"fatigue":0.16},
+  "Reza-V8": {"armScale":0.95,"posture":0.010,"headBias":-0.004,"energy":0.44,"fatigue":0.16},
+  "Bento-V11": {"armScale":0.93,"posture":0.014,"headBias":-0.009,"energy":0.38,"fatigue":0.22},
+  "Bento-V10": {"armScale":0.93,"posture":0.014,"headBias":-0.009,"energy":0.38,"fatigue":0.22},
+  "Bento-V9": {"armScale":0.93,"posture":0.014,"headBias":-0.009,"energy":0.38,"fatigue":0.22},
+  "Bento-V10": {"armScale":0.93,"posture":0.014,"headBias":-0.009,"energy":0.38,"fatigue":0.22},
+  "Bento-V7": {"armScale":0.93,"posture":0.014,"headBias":-0.009,"energy":0.38,"fatigue":0.22},
+  "Hana": {"armScale":1.06,"headBias":0.011,"energy":0.62},
+  "Sora": {"armScale":1.02,"posture":-0.006,"energy":0.51}
+}
+

@@ -1,0 +1,58 @@
+{
+  "walk": {
+    "id": "02_01",
+    "source": "https://github.com/una-dinosauria/cmu-mocap/blob/master/data/002/02_01.bvh",
+    "sha256": "cf56db43157acc3d200b3d4215523f54d354a8926bea67e1f6c8031bd335ba7e",
+    "frames": 86,
+    "bytes": 17708
+  },
+  "jog": {
+    "id": "02_03",
+    "source": "https://github.com/una-dinosauria/cmu-mocap/blob/master/data/002/02_03.bvh",
+    "sha256": "6f4d38b92b041221030de2e1058903e0f7a8fa08f9c6c9efabf7df9a128011ac",
+    "frames": 44,
+    "bytes": 9072
+  },
+  "lift": {
+    "id": "02_06",
+    "source": "https://github.com/una-dinosauria/cmu-mocap/blob/master/data/002/02_06.bvh",
+    "sha256": "8aa5a8a583aeb20f0e66d4985f04b93becfb9af7eac534b20e62934911bf68bc",
+    "frames": 559,
+    "bytes": 114290
+  },
+  "sit": {
+    "id": "143_18",
+    "source": "https://github.com/una-dinosauria/cmu-mocap/blob/master/data/143/143_18.bvh",
+    "sha256": "1b55e3b6fe9254c14acc5cc53cd6e8ede16d21682029c4ccf56d374d612f508f",
+    "frames": 189,
+    "bytes": 38924
+  },
+  "walk_casual": {
+    "id": "07_01",
+    "source": "https://github.com/una-dinosauria/cmu-mocap/blob/master/data/007/07_01.bvh",
+    "sha256": "f8d82ea6ed1aab0cb7d9ee680f476b65471e2322e1da84add8a8527a2cb0b9a2",
+    "frames": 80,
+    "bytes": 16220
+  },
+  "turn": {
+    "id": "06_12",
+    "source": "https://github.com/una-dinosauria/cmu-mocap/blob/master/data/006/06_12.bvh",
+    "sha256": "f5741499f6353d99dda378d4b4bce1c19715652860e5e42d236e5e1d4f54114f",
+    "frames": 306,
+    "bytes": 62867
+  },
+  "idle": {
+    "id": "01_01",
+    "source": "https://github.com/una-dinosauria/cmu-mocap/blob/master/data/001/01_01.bvh",
+    "sha256": "305cc58cba2314e2686b7207ffb433946d7bbfd0a396ac8110df8f57b54f8481",
+    "frames": 688,
+    "bytes": 141528
+  },
+  "wave": {
+    "id": "143_11",
+    "source": "https://github.com/una-dinosauria/cmu-mocap/blob/master/data/143/143_11.bvh",
+    "sha256": "a0a8c2c13a0870596abfb7410da3551a060e991f4ec51fe85a6c09009083ce33",
+    "frames": 165,
+    "bytes": 33849
+  }
+}

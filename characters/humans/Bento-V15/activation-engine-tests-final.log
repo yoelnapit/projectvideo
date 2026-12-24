@@ -1,0 +1,1100 @@
+TAP version 13
+# Subtest: acting is seekable and respects actor timing
+ok 1 - acting is seekable and respects actor timing
+  ---
+  duration_ms: 3.5941
+  ...
+# Subtest: speaker follows envelope and changes vowels at adjacent word boundaries
+ok 2 - speaker follows envelope and changes vowels at adjacent word boundaries
+  ---
+  duration_ms: 1.6069
+  ...
+# Subtest: signed turn preserves landmarks
+ok 3 - signed turn preserves landmarks
+  ---
+  duration_ms: 1.6755
+  ...
+# Subtest: walk and run support feet never slide
+ok 4 - walk and run support feet never slide
+  ---
+  duration_ms: 4.8147
+  ...
+# Subtest: seating preserves shin length and floor contact
+ok 5 - seating preserves shin length and floor contact
+  ---
+  duration_ms: 0.7938
+  ...
+# Subtest: explicit mouth shapes respect silence, closure and timing
+ok 6 - explicit mouth shapes respect silence, closure and timing
+  ---
+  duration_ms: 0.7309
+  ...
+# Subtest: head leads shoulders and hips in either direction without history
+ok 7 - head leads shoulders and hips in either direction without history
+  ---
+  duration_ms: 0.6072
+  ...
+# Subtest: animeLook and animePalettes cover golden, day, dusk, and night presets
+ok 8 - animeLook and animePalettes cover golden, day, dusk, and night presets
+  ---
+  duration_ms: 2.7108
+  ...
+# Subtest: animeGradientMap creates a cached crisp NearestFilter step DataTexture
+ok 9 - animeGradientMap creates a cached crisp NearestFilter step DataTexture
+  ---
+  duration_ms: 0.894
+  ...
+# Subtest: animeLight converts standard meshes to MeshToonMaterial cel shading while keeping MeshBasicMaterial intact
+ok 10 - animeLight converts standard meshes to MeshToonMaterial cel shading while keeping MeshBasicMaterial intact
+  ---
+  duration_ms: 5.7789
+  ...
+# Subtest: animeSky attaches a BackSide dome tagged userData.sky for ink pass exclusion
+ok 11 - animeSky attaches a BackSide dome tagged userData.sky for ink pass exclusion
+  ---
+  duration_ms: 2.7664
+  ...
+# Subtest: animeOutline attaches BackSide hull to solid meshes, skips sky/basic, and supports rimIntensity override
+ok 12 - animeOutline attaches BackSide hull to solid meshes, skips sky/basic, and supports rimIntensity override
+  ---
+  duration_ms: 6.0961
+  ...
+# Subtest: portrait lights filter shadows and avoid a second sleeve outline
+ok 13 - portrait lights filter shadows and avoid a second sleeve outline
+  ---
+  duration_ms: 3.3978
+  ...
+# Subtest: shoe contacts fade on lift and return deterministically
+ok 14 - shoe contacts fade on lift and return deterministically
+  ---
+  duration_ms: 5.6096
+  ...
+# Subtest: cylinder curvature and digit length control distal flexion
+ok 15 - cylinder curvature and digit length control distal flexion
+  ---
+  duration_ms: 3.4282
+  ...
+# Subtest: daylight replays without drift and respects baseline light
+ok 16 - daylight replays without drift and respects baseline light
+  ---
+  duration_ms: 3.9382
+  ...
+# Subtest: ramp follows continuous support normal and plant height
+ok 17 - ramp follows continuous support normal and plant height
+  ---
+  duration_ms: 3.5328
+  ...
+# Subtest: character defaults merge and a carried object cannot change mass across cuts
+ok 18 - character defaults merge and a carried object cannot change mass across cuts
+  ---
+  duration_ms: 4.2154
+  ...
+# Subtest: Bento V7 motion, head turns, two leads, thin blockers and cuts
+ok 19 - Bento V7 motion, head turns, two leads, thin blockers and cuts
+  ---
+  duration_ms: 1326.0435
+  ...
+# Subtest: BVH neutral calibration and sample interpolation
+ok 20 - BVH neutral calibration and sample interpolation
+  ---
+  duration_ms: 8.0089
+  ...
+# Subtest: walk lane clears box and other actor
+ok 21 - walk lane clears box and other actor
+  ---
+  duration_ms: 1.737
+  ...
+# Subtest: Bento-V7 extended reach keeps planted feet and reports impossible goals
+ok 22 - Bento-V7 extended reach keeps planted feet and reports impossible goals
+  ---
+  duration_ms: 529.6459
+  ...
+# Subtest: Hana extended reach keeps planted feet and reports impossible goals
+ok 23 - Hana extended reach keeps planted feet and reports impossible goals
+  ---
+  duration_ms: 405.4909
+  ...
+# Subtest: Sora keeps facial animation and separate vest geometry
+ok 24 - Sora keeps facial animation and separate vest geometry
+  ---
+  duration_ms: 1167.7936
+  ...
+# Subtest: profile warnings distinguish faces and uniform silhouettes
+ok 25 - profile warnings distinguish faces and uniform silhouettes
+  ---
+  duration_ms: 1.6626
+  ...
+# Subtest: Hana shirt joins collar, sleeves blend into shoulders and cuffs
+ok 26 - Hana shirt joins collar, sleeves blend into shoulders and cuffs
+  ---
+  duration_ms: 1105.6923
+  ...
+# Subtest: Sora shirt joins collar, sleeves blend into shoulders and cuffs
+ok 27 - Sora shirt joins collar, sleeves blend into shoulders and cuffs
+  ---
+  duration_ms: 1017.5522
+  ...
+# Subtest: Hana raised arms, sleeve clearance and mirrored palm controls
+ok 28 - Hana raised arms, sleeve clearance and mirrored palm controls
+  ---
+  duration_ms: 1025.9635
+  ...
+# Subtest: Sora raised arms, sleeve clearance and mirrored palm controls
+ok 29 - Sora raised arms, sleeve clearance and mirrored palm controls
+  ---
+  duration_ms: 1049.2672
+  ...
+# Subtest: Hana pinnae are part of the animated head on both sides
+ok 30 - Hana pinnae are part of the animated head on both sides
+  ---
+  duration_ms: 918.9964
+  ...
+# Subtest: Sora pinnae are part of the animated head on both sides
+ok 31 - Sora pinnae are part of the animated head on both sides
+  ---
+  duration_ms: 523.5579
+  ...
+# Subtest: Raka office preserves expressions, wrist orientation and collar clearance
+ok 32 - Raka office preserves expressions, wrist orientation and collar clearance
+  ---
+  duration_ms: 525.546
+  ...
+# Subtest: Raka home preserves expressions, wrist orientation and collar clearance
+ok 33 - Raka home preserves expressions, wrist orientation and collar clearance
+  ---
+  duration_ms: 260.0603
+  ...
+# Subtest: character schema rejects unsafe names and unknown styles
+ok 34 - character schema rejects unsafe names and unknown styles
+  ---
+  duration_ms: 2.2582
+  ...
+# Subtest: 16.3 lazy generation, reuse, scale and shared animation
+ok 35 - 16.3 lazy generation, reuse, scale and shared animation
+  ---
+  duration_ms: 2513.439
+  ...
+# Subtest: baked geometry keeps world projection, vertex colors and restores scene
+ok 36 - baked geometry keeps world projection, vertex colors and restores scene
+  ---
+  duration_ms: 9.4367
+  ...
+# Subtest: recorded limbs transfer on swing only and leave support pose intact
+ok 37 - recorded limbs transfer on swing only and leave support pose intact
+  ---
+  duration_ms: 3.7108
+  ...
+# Subtest: facial actions fade and malformed channels fail
+ok 38 - facial actions fade and malformed channels fail
+  ---
+  duration_ms: 1.3238
+  ...
+# Subtest: finger contact proxies distinguish outside and inside
+ok 39 - finger contact proxies distinguish outside and inside
+  ---
+  duration_ms: 0.457
+  ...
+# Subtest: alignment is gated by time, visible speaker and shot
+ok 40 - alignment is gated by time, visible speaker and shot
+  ---
+  duration_ms: 3.934
+  ...
+# Subtest: dolly fits opposing anchors and returns optical depth
+ok 41 - dolly fits opposing anchors and returns optical depth
+  ---
+  duration_ms: 2.787
+  ...
+# Subtest: continuity tolerates poses and detects changed costume and missing prop
+ok 42 - continuity tolerates poses and detects changed costume and missing prop
+  ---
+  duration_ms: 3.911
+  ...
+# Subtest: secondary motion is seekable with planted feet
+ok 43 - secondary motion is seekable with planted feet
+  ---
+  duration_ms: 421.7679
+  ...
+# Subtest: prop support side -1
+ok 44 - prop support side -1
+  ---
+  duration_ms: 299.9733
+  ...
+# Subtest: prop support side 1
+ok 45 - prop support side 1
+  ---
+  duration_ms: 185.7264
+  ...
+# Subtest: planted feet stay fixed under acceleration walk
+ok 46 - planted feet stay fixed under acceleration walk
+  ---
+  duration_ms: 8.0688
+  ...
+# Subtest: planted feet stay fixed under acceleration run
+ok 47 - planted feet stay fixed under acceleration run
+  ---
+  duration_ms: 5.1146
+  ...
+# Subtest: reject degenerate travel and invalid step lengths
+ok 48 - reject degenerate travel and invalid step lengths
+  ---
+  duration_ms: 0.6947
+  ...
+# Subtest: knees and intermediate leg surfaces remain behind the fabric in the seated and travelling poses
+ok 49 - knees and intermediate leg surfaces remain behind the fabric in the seated and travelling poses
+  ---
+  duration_ms: 863.9114
+  ...
+# Subtest: both hands retain independent world targets with foot motion
+ok 50 - both hands retain independent world targets with foot motion
+  ---
+  duration_ms: 185.786
+  ...
+# Subtest: free arms oppose the leading foot, partial step coordinates are safe
+ok 51 - free arms oppose the leading foot, partial step coordinates are safe
+  ---
+  duration_ms: 177.9636
+  ...
+# Subtest: fixed bone lengths and fingertip contact during wrist rotation
+ok 52 - fixed bone lengths and fingertip contact during wrist rotation
+  ---
+  duration_ms: 3.2259
+  ...
+# Subtest: unreachable hands never stretch and invalid bends fail
+ok 53 - unreachable hands never stretch and invalid bends fail
+  ---
+  duration_ms: 0.5518
+  ...
+# Subtest: swept segment detects tunneling but permits tangency
+ok 54 - swept segment detects tunneling but permits tangency
+  ---
+  duration_ms: 1.6836
+  ...
+# Subtest: nearest contact alone cannot validate a grip
+ok 55 - nearest contact alone cannot validate a grip
+  ---
+  duration_ms: 0.787
+  ...
+# Subtest: Bento clears armrests during seating and after a seek
+ok 56 - Bento clears armrests during seating and after a seek
+  ---
+  duration_ms: 5053.8494
+  ...
+# Subtest: rani live room contacts
+ok 57 - rani live room contacts
+  ---
+  duration_ms: 9289.2564
+  ...
+# mm max sole error, seated min/max, min table X 0.529 1.585 1.585 108.814
+# Subtest: sari live room contacts
+ok 58 - sari live room contacts
+  ---
+  duration_ms: 4457.8633
+  ...
+# mm max sole error, seated min/max, min table X 0.494 0.316 0.316 100.011
+# Subtest: topics retain distinct phases and skip duplicates
+ok 59 - topics retain distinct phases and skip duplicates
+  ---
+  duration_ms: 628.4623
+  ...
+# Subtest: shot view retains the action and adjacent cuts
+ok 60 - shot view retains the action and adjacent cuts
+  ---
+  duration_ms: 1521.7387
+  ...
+# Subtest: brief mode preserves dialogue and adjacent cues in less space
+ok 61 - brief mode preserves dialogue and adjacent cues in less space
+  ---
+  duration_ms: 699.6632
+  ...
+# Subtest: studio topic is selective and deduplicated
+ok 62 - studio topic is selective and deduplicated
+  ---
+  duration_ms: 469.9389
+  ...
+# Subtest: V16 guidance separates cast and room and stays compact
+ok 63 - V16 guidance separates cast and room and stays compact
+  ---
+  duration_ms: 973.3562
+  ...
+# Subtest: every registered topic resolves to a section
+ok 64 - every registered topic resolves to a section
+  ---
+  duration_ms: 353.2327
+  ...
+# Subtest: recording library has real, bounded non-static tracks
+ok 65 - recording library has real, bounded non-static tracks
+  ---
+  duration_ms: 57.4761
+  ...
+# Subtest: spring and posture are seek-stable, mass transfers across hips
+ok 66 - spring and posture are seek-stable, mass transfers across hips
+  ---
+  duration_ms: 4.0758
+  ...
+# Subtest: jog has suspension, flat gait always has a planted shoe
+ok 67 - jog has suspension, flat gait always has a planted shoe
+  ---
+  duration_ms: 4.685
+  ...
+# Subtest: partner gaze resolves, clips fade after walking
+ok 68 - partner gaze resolves, clips fade after walking
+  ---
+  duration_ms: 69.0796
+  ...
+# Subtest: room cache normalizes defaults and keeps instances independent
+ok 69 - room cache normalizes defaults and keeps instances independent
+  ---
+  duration_ms: 32.742
+  ...
+# Subtest: Rani seat and floor anchors follow scale and translation
+ok 70 - Rani seat and floor anchors follow scale and translation
+  ---
+  duration_ms: 17.8289
+  ...
+# Subtest: live prop clearance distinguishes touching, hidden and unsupported props
+ok 71 - live prop clearance distinguishes touching, hidden and unsupported props
+  ---
+  duration_ms: 6.2092
+  ...
+# Subtest: invalid layout inputs fail before scene construction
+ok 72 - invalid layout inputs fail before scene construction
+  ---
+  duration_ms: 1.1506
+  ...
+# Subtest: director avoids a blocked angle, holds side, and reproduces a focus pull after seeking
+ok 73 - director avoids a blocked angle, holds side, and reproduces a focus pull after seeking
+  ---
+  duration_ms: 29.2087
+  ...
+# Subtest: all camera intentions fit portrait and landscape across the move
+ok 74 - all camera intentions fit portrait and landscape across the move
+  ---
+  duration_ms: 114.676
+  ...
+# Subtest: vista is repeatable and night lighting has distinct fog and a warm bounce
+ok 75 - vista is repeatable and night lighting has distinct fog and a warm bounce
+  ---
+  duration_ms: 280.0737
+  ...
+# Subtest: film palette selection respects direction and rejects broken inputs
+ok 76 - film palette selection respects direction and rejects broken inputs
+  ---
+  duration_ms: 2.7593
+  ...
+# Subtest: film cubes preserve black, white and a monotonic grey scale
+ok 77 - film cubes preserve black, white and a monotonic grey scale
+  ---
+  duration_ms: 91.72
+  ...
+# Subtest: pet-only scenes still get weather and grade without dimming empty sets
+ok 78 - pet-only scenes still get weather and grade without dimming empty sets
+  ---
+  duration_ms: 5.2523
+  ...
+# Subtest: ray field samples visible fixed geometry, clamps edges and ignores skin
+ok 79 - ray field samples visible fixed geometry, clamps edges and ignores skin
+  ---
+  duration_ms: 20.3384
+  ...
+# Subtest: secondary rays use only tagged meshes and preserve instance transforms
+ok 80 - secondary rays use only tagged meshes and preserve instance transforms
+  ---
+  duration_ms: 3.7751
+  ...
+# Subtest: anticipation leads the reaction, settles and leaves partner eyelines intact
+ok 81 - anticipation leads the reaction, settles and leaves partner eyelines intact
+  ---
+  duration_ms: 0.5411
+  ...
+# Subtest: sustained luminance change across an edit is advisory only
+ok 82 - sustained luminance change across an edit is advisory only
+  ---
+  duration_ms: 19.4848
+  ...
+# Subtest: valid Foley manifest retains exact source trim and timeline anchor
+ok 83 - valid Foley manifest retains exact source trim and timeline anchor
+  ---
+  duration_ms: 4.4673
+  ...
+# Subtest: effect requirements are not met by missing or mislabeled ambient track
+ok 84 - effect requirements are not met by missing or mislabeled ambient track
+  ---
+  duration_ms: 1.1901
+  ...
+# Subtest: no voice, music, dialogue or uncredited file in Foley-only mode
+ok 85 - no voice, music, dialogue or uncredited file in Foley-only mode
+  ---
+  duration_ms: 0.3884
+  ...
+# Subtest: cue intervals stay within the native timeline
+ok 86 - cue intervals stay within the native timeline
+  ---
+  duration_ms: 0.5144
+  ...
+# Subtest: partial resume checks each frame against its own inputs and bytes
+ok 87 - partial resume checks each frame against its own inputs and bytes
+  ---
+  duration_ms: 349.9793
+  ...
+# Subtest: frame-local grades keep adjacent receipts reusable
+ok 88 - frame-local grades keep adjacent receipts reusable
+  ---
+  duration_ms: 135.4141
+  ...
+# Subtest: walk settles, double supports, rolls toe then heel, preserves endpoints
+ok 89 - walk settles, double supports, rolls toe then heel, preserves endpoints
+  ---
+  duration_ms: 6.1632
+  ...
+# Subtest: Hana both leading feet and support lock
+ok 90 - Hana both leading feet and support lock
+  ---
+  duration_ms: 1206.828
+  ...
+# Subtest: Sora both leading feet and support lock
+ok 91 - Sora both leading feet and support lock
+  ---
+  duration_ms: 1207.3239
+  ...
+# Subtest: Raka both leading feet and support lock
+ok 92 - Raka both leading feet and support lock
+  ---
+  duration_ms: 976.0796
+  ...
+# Subtest: Ibu both leading feet and support lock
+ok 93 - Ibu both leading feet and support lock
+  ---
+  duration_ms: 977.2619
+  ...
+# Subtest: Ari both leading feet and support lock
+ok 94 - Ari both leading feet and support lock
+  ---
+  duration_ms: 2201.6563
+  ...
+# Subtest: Rani-16.2 both leading feet and support lock
+ok 95 - Rani-16.2 both leading feet and support lock
+  ---
+  duration_ms: 142.9466
+  ...
+# Subtest: gesture selection, release, independent typing and invalid targets
+ok 96 - gesture selection, release, independent typing and invalid targets
+  ---
+  duration_ms: 3.4279
+  ...
+# Subtest: Raka changes each finger, keeps opposite hand fixed, resets face and pose
+ok 97 - Raka changes each finger, keeps opposite hand fixed, resets face and pose
+  ---
+  duration_ms: 1206.026
+  ...
+# Subtest: Hana changes each finger, keeps opposite hand fixed, resets face and pose
+ok 98 - Hana changes each finger, keeps opposite hand fixed, resets face and pose
+  ---
+  duration_ms: 1213.2948
+  ...
+# Subtest: Sora changes each finger, keeps opposite hand fixed, resets face and pose
+ok 99 - Sora changes each finger, keeps opposite hand fixed, resets face and pose
+  ---
+  duration_ms: 1083.662
+  ...
+# Subtest: Bento-V5 changes each finger, keeps opposite hand fixed, resets face and pose
+ok 100 - Bento-V5 changes each finger, keeps opposite hand fixed, resets face and pose
+  ---
+  duration_ms: 526.4811
+  ...
+# Subtest: Bento-V6 changes each finger, keeps opposite hand fixed, resets face and pose
+ok 101 - Bento-V6 changes each finger, keeps opposite hand fixed, resets face and pose
+  ---
+  duration_ms: 453.2512
+  ...
+# Subtest: Bento-V7 changes each finger, keeps opposite hand fixed, resets face and pose
+ok 102 - Bento-V7 changes each finger, keeps opposite hand fixed, resets face and pose
+  ---
+  duration_ms: 329.3027
+  ...
+# Subtest: GLB parser rejects non-binary input
+ok 103 - GLB parser rejects non-binary input
+  ---
+  duration_ms: 1.8201
+  ...
+# Subtest: Rani V16.1 roundtrip, absolute posing and sole locks
+ok 104 - Rani V16.1 roundtrip, absolute posing and sole locks
+  ---
+  duration_ms: 394.1934
+  ...
+# Subtest: free flight is continuous and independent of frame rate
+ok 105 - free flight is continuous and independent of frame rate
+  ---
+  duration_ms: 4.0962
+  ...
+# Subtest: no hidden reversal during push-off and no jump while walking
+ok 106 - no hidden reversal during push-off and no jump while walking
+  ---
+  duration_ms: 6.345
+  ...
+# Subtest: Hana jump, landing and clearance
+ok 107 - Hana jump, landing and clearance
+  ---
+  duration_ms: 689.1485
+  ...
+# Subtest: Bento-V7 jump, landing and clearance
+ok 108 - Bento-V7 jump, landing and clearance
+  ---
+  duration_ms: 562.8407
+  ...
+# Subtest: Rani-16.2 jump, landing and clearance
+ok 109 - Rani-16.2 jump, landing and clearance
+  ---
+  duration_ms: 263.2439
+  ...
+# Subtest: windmill rotates deterministically with unit scale clearance proxy
+ok 110 - windmill rotates deterministically with unit scale clearance proxy
+  ---
+  duration_ms: 197.1643
+  ...
+# Subtest: weighted bind, mirror, joint reset and idempotent initialization
+ok 111 - weighted bind, mirror, joint reset and idempotent initialization
+  ---
+  duration_ms: 329.5457
+  ...
+# Subtest: world reach locks, releases and survives random seeks
+ok 112 - world reach locks, releases and survives random seeks
+  ---
+  duration_ms: 249.4373
+  ...
+# Subtest: extra shot time becomes a hold, intentional sustained walks opt in
+ok 113 - extra shot time becomes a hold, intentional sustained walks opt in
+  ---
+  duration_ms: 118.599
+  ...
+# Subtest: resting hands point down, palms inward and thumb edges forward
+ok 114 - resting hands point down, palms inward and thumb edges forward
+  ---
+  duration_ms: 546.4717
+  ...
+# Subtest: both hands cup the sphere independently and clear one another
+ok 115 - both hands cup the sphere independently and clear one another
+  ---
+  duration_ms: 328.3748
+  ...
+# Subtest: collars follow torso independently of hairstyle with mirrored, intact folds
+ok 116 - collars follow torso independently of hairstyle with mirrored, intact folds
+  ---
+  duration_ms: 506.7075
+  ...
+# Subtest: shirt stays tucked during a lean and detects displaced clothing
+ok 117 - shirt stays tucked during a lean and detects displaced clothing
+  ---
+  duration_ms: 275.6865
+  ...
+# Subtest: all motion controls remain finite at boundaries and midpoint
+ok 118 - all motion controls remain finite at boundaries and midpoint
+  ---
+  duration_ms: 4.3148
+  ...
+# Subtest: one or both hands always own the prop
+ok 119 - one or both hands always own the prop
+  ---
+  duration_ms: 0.9018
+  ...
+# Subtest: lip sync only active on direct speech within its measured interval
+ok 120 - lip sync only active on direct speech within its measured interval
+  ---
+  duration_ms: 1.2213
+  ...
+# Subtest: adjacent vowels blend without a false closure and bilabials seal
+ok 121 - adjacent vowels blend without a false closure and bilabials seal
+  ---
+  duration_ms: 2.0797
+  ...
+# Subtest: review links to actual speech frames and physical contacts
+ok 122 - review links to actual speech frames and physical contacts
+  ---
+  duration_ms: 1.9218
+  ...
+# Subtest: Ari.glb expressions stay ordered and seek-stable
+ok 123 - Ari.glb expressions stay ordered and seek-stable
+  ---
+  duration_ms: 838.2501
+  ...
+# Subtest: Bento-V10.glb expressions stay ordered and seek-stable
+ok 124 - Bento-V10.glb expressions stay ordered and seek-stable
+  ---
+  duration_ms: 991.4092
+  ...
+# Subtest: Bento-V11.glb expressions stay ordered and seek-stable
+ok 125 - Bento-V11.glb expressions stay ordered and seek-stable
+  ---
+  duration_ms: 474.8252
+  ...
+# Subtest: Bento-V12.glb expressions stay ordered and seek-stable
+ok 126 - Bento-V12.glb expressions stay ordered and seek-stable
+  ---
+  duration_ms: 698.7116
+  ...
+# Subtest: Bento-V15.glb expressions stay ordered and seek-stable
+ok 127 - Bento-V15.glb expressions stay ordered and seek-stable
+  ---
+  duration_ms: 524.1257
+  ...
+# Subtest: Bento-V4.glb expressions stay ordered and seek-stable
+ok 128 - Bento-V4.glb expressions stay ordered and seek-stable
+  ---
+  duration_ms: 433.6161
+  ...
+# Subtest: Bento-V5.glb expressions stay ordered and seek-stable
+ok 129 - Bento-V5.glb expressions stay ordered and seek-stable
+  ---
+  duration_ms: 294.6314
+  ...
+# Subtest: Bento-V6.glb expressions stay ordered and seek-stable
+ok 130 - Bento-V6.glb expressions stay ordered and seek-stable
+  ---
+  duration_ms: 298.0761
+  ...
+# Subtest: Bento-V7.glb expressions stay ordered and seek-stable
+ok 131 - Bento-V7.glb expressions stay ordered and seek-stable
+  ---
+  duration_ms: 255.052
+  ...
+# Subtest: Bento-V8.glb expressions stay ordered and seek-stable
+ok 132 - Bento-V8.glb expressions stay ordered and seek-stable
+  ---
+  duration_ms: 321.7481
+  ...
+# Subtest: Bento-V9.glb expressions stay ordered and seek-stable
+ok 133 - Bento-V9.glb expressions stay ordered and seek-stable
+  ---
+  duration_ms: 326.254
+  ...
+# Subtest: Bento.glb expressions stay ordered and seek-stable
+ok 134 - Bento.glb expressions stay ordered and seek-stable
+  ---
+  duration_ms: 89.0286
+  ...
+# Subtest: Hana.glb expressions stay ordered and seek-stable
+ok 135 - Hana.glb expressions stay ordered and seek-stable
+  ---
+  duration_ms: 618.8314
+  ...
+# Subtest: Ibu.glb expressions stay ordered and seek-stable
+ok 136 - Ibu.glb expressions stay ordered and seek-stable
+  ---
+  duration_ms: 98.1275
+  ...
+# Subtest: Raka.glb expressions stay ordered and seek-stable
+ok 137 - Raka.glb expressions stay ordered and seek-stable
+  ---
+  duration_ms: 311.5422
+  ...
+# Subtest: Sora.glb expressions stay ordered and seek-stable
+ok 138 - Sora.glb expressions stay ordered and seek-stable
+  ---
+  duration_ms: 358.7843
+  ...
+# Subtest: Bento V15 native fingers, gaze, expression reset and planted walk
+ok 139 - Bento V15 native fingers, gaze, expression reset and planted walk
+  ---
+  duration_ms: 205.2359
+  ...
+# Subtest: timed voice, monologue and offscreen gating
+ok 140 - timed voice, monologue and offscreen gating
+  ---
+  duration_ms: 2.9216
+  ...
+# Subtest: extra speech does not stretch physical motion
+ok 141 - extra speech does not stretch physical motion
+  ---
+  duration_ms: 6.107
+  ...
+# Subtest: new-project stages engine, cast GLBs, and anime-3d starter scene
+ok 142 - new-project stages engine, cast GLBs, and anime-3d starter scene
+  ---
+  duration_ms: 2372.0612
+  ...
+# Subtest: Hana.glb loads with raniDriver, Blink/Smile morphs, animeLight, and animeOutline
+ok 143 - Hana.glb loads with raniDriver, Blink/Smile morphs, animeLight, and animeOutline
+  ---
+  duration_ms: 549.807
+  ...
+# Subtest: Sora.glb loads with raniDriver, naturalWalkPose ankle pitch, Blink/Smile morphs, and animeOutline
+ok 144 - Sora.glb loads with raniDriver, naturalWalkPose ankle pitch, Blink/Smile morphs, and animeOutline
+  ---
+  duration_ms: 317.8444
+  ...
+# Subtest: staged clearance checks moving humans, solid sets, grip separation and hidden cast
+ok 145 - staged clearance checks moving humans, solid sets, grip separation and hidden cast
+  ---
+  duration_ms: 1508.0632
+  ...
+# Subtest: cast aliases resolve uniquely and BVH cache invalidates on source change
+ok 146 - cast aliases resolve uniquely and BVH cache invalidates on source change
+  ---
+  duration_ms: 54.3616
+  ...
+# Subtest: matching, stable seek, fatigue and blended cues
+ok 147 - matching, stable seek, fatigue and blended cues
+  ---
+  duration_ms: 4.3893
+  ...
+# Subtest: swept segment between keys blocks a walk
+ok 148 - swept segment between keys blocks a walk
+  ---
+  duration_ms: 4.7286
+  ...
+# Subtest: adaptive grip and safe bounds
+ok 149 - adaptive grip and safe bounds
+  ---
+  duration_ms: 1.1963
+  ...
+# Subtest: Bento deformation is reversible on seek
+ok 150 - Bento deformation is reversible on seek
+  ---
+  duration_ms: 898.8818
+  ...
+# Subtest: reaction framing, spatial sound and flash across uncut frames
+ok 151 - reaction framing, spatial sound and flash across uncut frames
+  ---
+  duration_ms: 2.7502
+  ...
+# Subtest: idle and blinking follow seconds at different fps, including random access
+ok 152 - idle and blinking follow seconds at different fps, including random access
+  ---
+  duration_ms: 415.8807
+  ...
+# Subtest: performance preflight catches silent staging errors
+ok 153 - performance preflight catches silent staging errors
+  ---
+  duration_ms: 1.6411
+  ...
+# Subtest: handset follows translated and rotated parents, both hands, all contact pads
+ok 154 - handset follows translated and rotated parents, both hands, all contact pads
+  ---
+  duration_ms: 143.969
+  ...
+# Subtest: cast changes height, mass, leg and shoe shapes independently of pigment
+ok 155 - cast changes height, mass, leg and shoe shapes independently of pigment
+  ---
+  duration_ms: 803.3817
+  ...
+# Subtest: hand path is continuous in velocity even with unequal intervals
+ok 156 - hand path is continuous in velocity even with unequal intervals
+  ---
+  duration_ms: 1.2017
+  ...
+# Subtest: Miso V4 locomotion and expression
+ok 157 - Miso V4 locomotion and expression
+  ---
+  duration_ms: 1145.8788
+  ...
+# {"slip":1.1443916996305594e-16,"low":0.0005226453873453076,"peak":0.019220573116998478}
+# Subtest: Biscuit V4 locomotion and expression
+ok 158 - Biscuit V4 locomotion and expression
+  ---
+  duration_ms: 1323.9586
+  ...
+# {"slip":1.6883057536160649e-16,"low":0.0007186339338269394,"peak":0.02713812698302072}
+# Subtest: Frost V4 locomotion and expression
+ok 159 - Frost V4 locomotion and expression
+  ---
+  duration_ms: 1065.7425
+  ...
+# {"slip":2.2887833992611187e-16,"low":0.0010446329699525894,"peak":0.034118814257410895}
+# Subtest: pet to pet paw touch and seated Rani hand cue on raised platform
+ok 160 - pet to pet paw touch and seated Rani hand cue on raised platform
+  ---
+  duration_ms: 608.0915
+  ...
+# Subtest: invalid gait cues fail early
+ok 161 - invalid gait cues fail early
+  ---
+  duration_ms: 0.5528
+  ...
+# Subtest: one continuous track can be sampled out of order at cuts
+ok 162 - one continuous track can be sampled out of order at cuts
+  ---
+  duration_ms: 162.4554
+  ...
+# Subtest: Bento-V7 balance, seat and recovery
+ok 163 - Bento-V7 balance, seat and recovery
+  ---
+  duration_ms: 6494.9945
+  ...
+# Subtest: Hana balance, seat and recovery
+ok 164 - Hana balance, seat and recovery
+  ---
+  duration_ms: 2639.6161
+  ...
+# Subtest: Raka balance, seat and recovery
+ok 165 - Raka balance, seat and recovery
+  ---
+  duration_ms: 1516.2082
+  ...
+# Subtest: Rani-16.2 balance, seat and recovery
+ok 166 - Rani-16.2 balance, seat and recovery
+  ---
+  duration_ms: 1466.3667
+  ...
+# Subtest: Sora balance, seat and recovery
+ok 167 - Sora balance, seat and recovery
+  ---
+  duration_ms: 1887.7022
+  ...
+# Subtest: Ibu balance, seat and recovery
+ok 168 - Ibu balance, seat and recovery
+  ---
+  duration_ms: 1970.7725
+  ...
+# Subtest: Ari balance, seat and recovery
+ok 169 - Ari balance, seat and recovery
+  ---
+  duration_ms: 2541.2572
+  ...
+# Subtest: repeatable physics across fps, direction of time and gravity
+ok 170 - repeatable physics across fps, direction of time and gravity
+  ---
+  duration_ms: 94.3679
+  ...
+# Subtest: walk uses actual landings and resets at cuts
+ok 171 - walk uses actual landings and resets at cuts
+  ---
+  duration_ms: 8.0017
+  ...
+# Subtest: silent unless approved and matched, deterministic PCM
+ok 172 - silent unless approved and matched, deterministic PCM
+  ---
+  duration_ms: 123.1263
+  ...
+# Subtest: garment vertex inside set prop
+ok 173 - garment vertex inside set prop
+  ---
+  duration_ms: 3.3574
+  ...
+# Subtest: panel crosses between clear rendered endpoints; exact interval
+ok 174 - panel crosses between clear rendered endpoints; exact interval
+  ---
+  duration_ms: 4.203
+  ...
+# Subtest: sweep tests relative motion and all axes simultaneously
+ok 175 - sweep tests relative motion and all axes simultaneously
+  ---
+  duration_ms: 0.4816
+  ...
+# Subtest: missing witness blocks strict release; partial selection cannot claim pass
+ok 176 - missing witness blocks strict release; partial selection cannot claim pass
+  ---
+  duration_ms: 3.5596
+  ...
+# Subtest: separate positive gap, deep intersection, opposition and local drift gates
+ok 177 - separate positive gap, deep intersection, opposition and local drift gates
+  ---
+  duration_ms: 2.4849
+  ...
+# Subtest: finite cylinder catches contact beyond its end, not on infinite axis
+ok 178 - finite cylinder catches contact beyond its end, not on infinite axis
+  ---
+  duration_ms: 0.816
+  ...
+# Subtest: posed sampling uses current world/cylinder matrices and distinct vertices
+ok 179 - posed sampling uses current world/cylinder matrices and distinct vertices
+  ---
+  duration_ms: 3.5205
+  ...
+# Subtest: schema rejects empty, duplicate, directionless or out-of-timeline checks
+ok 180 - schema rejects empty, duplicate, directionless or out-of-timeline checks
+  ---
+  duration_ms: 0.7363
+  ...
+# Subtest: hair and cloth inertia lag a turn, settle and survive seeking
+ok 181 - hair and cloth inertia lag a turn, settle and survive seeking
+  ---
+  duration_ms: 8.7281
+  ...
+# Subtest: pad checks track rigid mesh offsets and ignore transparent steam
+ok 182 - pad checks track rigid mesh offsets and ignore transparent steam
+  ---
+  duration_ms: 10.6877
+  ...
+# Subtest: named takes preserve explicit direction and do not mutate source
+ok 183 - named takes preserve explicit direction and do not mutate source
+  ---
+  duration_ms: 4.6088
+  ...
+# Subtest: exhale settles and respects hand-authored eye channels
+ok 184 - exhale settles and respects hand-authored eye channels
+  ---
+  duration_ms: 1.2106
+  ...
+# Subtest: visual regression returns only the most changed frame per shot
+ok 185 - visual regression returns only the most changed frame per shot
+  ---
+  duration_ms: 1.7604
+  ...
+# Subtest: scene mode includes untagged set geometry once and skips actor copies
+ok 186 - scene mode includes untagged set geometry once and skips actor copies
+  ---
+  duration_ms: 4.8035
+  ...
+# Subtest: cut on pause with exact frame total, speaker and manual timing
+ok 187 - cut on pause with exact frame total, speaker and manual timing
+  ---
+  duration_ms: 8.3052
+  ...
+# Subtest: story rejects short beats and unexpected axis crossing
+ok 188 - story rejects short beats and unexpected axis crossing
+  ---
+  duration_ms: 1.2309
+  ...
+# Subtest: camera retries arc crossing without changing the side
+ok 189 - camera retries arc crossing without changing the side
+  ---
+  duration_ms: 18.0166
+  ...
+# Subtest: identical cut flagged and material library guarded
+ok 190 - identical cut flagged and material library guarded
+  ---
+  duration_ms: 2.9152
+  ...
+# Subtest: both directions plant and finish without crossing ankles
+ok 191 - both directions plant and finish without crossing ankles
+  ---
+  duration_ms: 6.4691
+  ...
+# Subtest: listener response follows an explicit stress word
+ok 192 - listener response follows an explicit stress word
+  ---
+  duration_ms: 1.3075
+  ...
+# Subtest: library and outfit variants, articulated seat, finger curl
+ok 193 - library and outfit variants, articulated seat, finger curl
+  ---
+  duration_ms: 970.5722
+  ...
+# Subtest: weather and shoulders are deterministic
+ok 194 - weather and shoulders are deterministic
+  ---
+  duration_ms: 6.494
+  ...
+# Subtest: prop ownership and blocking survive cuts and random seeking
+ok 195 - prop ownership and blocking survive cuts and random seeking
+  ---
+  duration_ms: 1.3931
+  ...
+# Subtest: forward approach locks planted ankles and headings in both directions
+ok 196 - forward approach locks planted ankles and headings in both directions
+  ---
+  duration_ms: 1361.0029
+  ...
+# Subtest: shoe checks catch floor penetration and a crossed stance
+ok 197 - shoe checks catch floor penetration and a crossed stance
+  ---
+  duration_ms: 122.194
+  ...
+# Subtest: hand entering shirt is reported even if wrist target is reachable
+ok 198 - hand entering shirt is reported even if wrist target is reachable
+  ---
+  duration_ms: 82.2178
+  ...
+# Subtest: Bento-V7 staged interactions
+ok 199 - Bento-V7 staged interactions
+  ---
+  duration_ms: 4155.0269
+  ...
+# Subtest: Hana staged interactions
+ok 200 - Hana staged interactions
+  ---
+  duration_ms: 1734.8181
+  ...
+# Subtest: Rani-16.2 staged interactions
+ok 201 - Rani-16.2 staged interactions
+  ---
+  duration_ms: 762.8577
+  ...
+# Subtest: compile two shots with a continuous prop and timing
+ok 202 - compile two shots with a continuous prop and timing
+  ---
+  duration_ms: 3.0696
+  ...
+# Subtest: speech controls, audio placement and cut-sensitive visual QA
+ok 203 - speech controls, audio placement and cut-sensitive visual QA
+  ---
+  duration_ms: 2.419
+  ...
+# Subtest: upward step planning preserves IK and ends at the top
+ok 204 - upward step planning preserves IK and ends at the top
+  ---
+  duration_ms: 172.7423
+  ...
+# Subtest: pose samples settle, stagger and seek deterministically
+ok 205 - pose samples settle, stagger and seek deterministically
+  ---
+  duration_ms: 4.0315
+  ...
+# Subtest: cast silhouettes differ with identical fabric and skin
+ok 206 - cast silhouettes differ with identical fabric and skin
+  ---
+  duration_ms: 0.8724
+  ...
+# Subtest: eye lines survive mirrored blocking and detect reversed pupils
+ok 207 - eye lines survive mirrored blocking and detect reversed pupils
+  ---
+  duration_ms: 605.2922
+  ...
+# Subtest: custom creature follows changing world targets
+ok 208 - custom creature follows changing world targets
+  ---
+  duration_ms: 0.9046
+  ...
+# Subtest: lighting preserves original material and can reduce set brightness
+ok 209 - lighting preserves original material and can reduce set brightness
+  ---
+  duration_ms: 2.5525
+  ...
+# Subtest: cat size uses world transform, independent of camera and seat elevation
+ok 210 - cat size uses world transform, independent of camera and seat elevation
+  ---
+  duration_ms: 5.3835
+  ...
+# Subtest: studio retains skin tint and shares linear maps across cast
+ok 211 - studio retains skin tint and shares linear maps across cast
+  ---
+  duration_ms: 1033.9048
+  ...
+# Subtest: both paws meet the floor and share their leg surface
+ok 212 - both paws meet the floor and share their leg surface
+  ---
+  duration_ms: 345.4162
+  ...
+# Subtest: waist seams stay closed through sitting and standing
+ok 213 - waist seams stay closed through sitting and standing
+  ---
+  duration_ms: 399.6621
+  ...
+# Subtest: outfit materials resolve without overwriting eyes and skin
+ok 214 - outfit materials resolve without overwriting eyes and skin
+  ---
+  duration_ms: 14.394
+  ...
+# Subtest: all six swatches have 1024px scalar dye, XY relief and roughness data
+ok 215 - all six swatches have 1024px scalar dye, XY relief and roughness data
+  ---
+  duration_ms: 418.4841
+  ...
+# Subtest: walking hands swing opposite the same-side foot, fingers below cuffs
+ok 216 - walking hands swing opposite the same-side foot, fingers below cuffs
+  ---
+  duration_ms: 3.2883
+  ...
+# Subtest: arm lengths stay fixed through reach and both hands reach the prop
+ok 217 - arm lengths stay fixed through reach and both hands reach the prop
+  ---
+  duration_ms: 1.7914
+  ...
+1..217
+# tests 217
+# suites 0
+# pass 217
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 21641.546

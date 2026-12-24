@@ -1,0 +1,136 @@
+{
+  "fps": 30,
+  "frames": 536,
+  "seed": 617877,
+  "mood": "golden",
+  "design": "original",
+  "cast": [
+    "Bento-V7.glb"
+  ],
+  "checkStage": true,
+  "events": {
+    "decelerate": 63,
+    "stop": 93,
+    "firstClimb": 123,
+    "lastClimb": 325,
+    "restart": 338,
+    "fullSpeed": 374,
+    "plants": [
+      149,
+      174,
+      198,
+      221,
+      245,
+      270,
+      297,
+      323,
+      349,
+      370
+    ]
+  },
+  "walks": {
+    "Bento-0": {
+      "startFrame": 123,
+      "frames": 250,
+      "distance": 3.58,
+      "lead": "R"
+    }
+  },
+  "acting": {},
+  "shots": [
+    {
+      "id": 1,
+      "end": 92,
+      "direction": {
+        "motion": [
+          "ride"
+        ],
+        "focusOn": "stairs",
+        "intent": "establish"
+      },
+      "start": 0,
+      "mode": "anime-3d"
+    },
+    {
+      "id": 2,
+      "end": 136,
+      "direction": {
+        "motion": [
+          "stall-catch-look-decide"
+        ],
+        "focusOn": "eyes",
+        "intent": "reaction"
+      },
+      "start": 92,
+      "mode": "anime-3d"
+    },
+    {
+      "id": 3,
+      "end": 316,
+      "direction": {
+        "motion": [
+          "climb"
+        ],
+        "focusOn": "torso",
+        "intent": "reveal"
+      },
+      "start": 136,
+      "mode": "anime-3d"
+    },
+    {
+      "id": 4,
+      "end": 348,
+      "direction": {
+        "motion": [
+          "first-motion-after-landing"
+        ],
+        "focusOn": "stairs",
+        "intent": "reveal"
+      },
+      "start": 316,
+      "mode": "anime-3d"
+    },
+    {
+      "id": 5,
+      "end": 365,
+      "direction": {
+        "motion": [
+          "check-moving-treads"
+        ],
+        "focusOn": "treads",
+        "intent": "insert"
+      },
+      "start": 348,
+      "mode": "anime-3d"
+    },
+    {
+      "id": 6,
+      "end": 456,
+      "direction": {
+        "motion": [
+          "sees-moving-treads",
+          "eyebrows-drawn",
+          "quiet-annoyed-hold",
+          "restrained-exhale"
+        ],
+        "focusOn": "eyes",
+        "intent": "reaction"
+      },
+      "start": 365,
+      "mode": "anime-3d"
+    },
+    {
+      "id": 7,
+      "end": 536,
+      "direction": {
+        "motion": [
+          "exhale-then-walk-away"
+        ],
+        "focusOn": "torso",
+        "intent": "farewell"
+      },
+      "start": 456,
+      "mode": "anime-3d"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "title": "The Last 1% V8",
+  "brand": "tiredfolks",
+  "fps": 30,
+  "frames": 570,
+  "seed": 165,
+  "style": "anime-3d",
+  "mood": "golden",
+  "cast": [
+    "Bento-V7.glb"
+  ],
+  "shots": [
+    {
+      "direction": {
+        "intent": "insert"
+      },
+      "start": 0,
+      "end": 36,
+      "beat": "One percent on the phone",
+      "id": 1
+    },
+    {
+      "direction": {
+        "intent": "establish"
+      },
+      "start": 36,
+      "end": 114,
+      "beat": "Bento sits and spots the charger",
+      "id": 2
+    },
+    {
+      "direction": {
+        "intent": "reaction"
+      },
+      "start": 114,
+      "end": 151,
+      "beat": "Bento picks up the USB connector",
+      "id": 3
+    },
+    {
+      "direction": {
+        "intent": "establish"
+      },
+      "start": 151,
+      "end": 204,
+      "beat": "Moves USB toward phone",
+      "id": 4
+    },
+    {
+      "end": 298,
+      "beat": "Charges and scrolls",
+      "direction": {
+        "intent": "insert"
+      },
+      "start": 204,
+      "id": 5
+    },
+    {
+      "end": 351,
+      "beat": "Bento settles into the sofa; the body pulls the cable",
+      "direction": {
+        "intent": "establish"
+      },
+      "start": 298,
+      "id": 6
+    },
+    {
+      "end": 375,
+      "beat": "Last swipe; screen suddenly goes black",
+      "direction": {
+        "intent": "insert"
+      },
+      "start": 351,
+      "id": 7
+    },
+    {
+      "direction": {
+        "intent": "reaction"
+      },
+      "start": 375,
+      "end": 411,
+      "beat": "Bento notices the blackout, then turns toward the outlet",
+      "id": 8
+    },
+    {
+      "direction": {
+        "intent": "reveal"
+      },
+      "start": 411,
+      "end": 445,
+      "beat": "The outlet is empty and adapter is on the rug",
+      "id": 9
+    },
+    {
+      "direction": {
+        "intent": "reaction"
+      },
+      "start": 445,
+      "end": 570,
+      "beat": "Back to Bento: shoulders and phone lower, mouth falls, seated resignation",
+      "id": 10
+    }
+  ],
+  "design": "original"
+}

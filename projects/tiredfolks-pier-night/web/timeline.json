@@ -1,0 +1,52 @@
+{
+  "personality": {
+    "Bento-V15-0": {
+      "armScale": 0.93,
+      "posture": 0.014,
+      "headBias": -0.009,
+      "energy": 0.30,
+      "fatigue": 0.36
+    }
+  },
+  "fps": 30,
+  "frames": 420,
+  "seed": 707026,
+  "mood": "night",
+  "design": "original",
+  "walks": {},
+  "acting": {
+    "Bento-V15-0": [
+      { "start": 0, "end": 165, "emotion": "tired", "expressionWeight": 0.72, "ease": 12 },
+      { "start": 165, "end": 265, "emotion": "tired", "expressionWeight": 0.88, "ease": 12 },
+      { "start": 265, "end": 420, "emotion": "sad", "expressionWeight": 0.82, "ease": 16 }
+    ]
+  },
+  "style": "3d",
+  "cast": ["Bento-V15.glb"],
+  "shots": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 145,
+      "mode": "3d",
+      "speaker": "Bento",
+      "direction": { "intent": "establish", "focus": "Bento-V15-0", "motion": ["idle", "smoke"] }
+    },
+    {
+      "id": 2,
+      "start": 145,
+      "end": 275,
+      "mode": "3d",
+      "speaker": "Bento",
+      "direction": { "intent": "action", "focus": "Bento-V15-0", "motion": ["inhale", "exhale"] }
+    },
+    {
+      "id": 3,
+      "start": 275,
+      "end": 420,
+      "mode": "3d",
+      "speaker": "Bento",
+      "direction": { "intent": "reaction", "focus": "Bento-V15-0", "portrait": true, "motion": ["idle", "look"] }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "fps": 30,
+  "frames": 2586,
+  "seed": 4202,
+  "mood": "golden",
+  "wardrobe": "home",
+  "design": "studio",
+  "style": "anime-3d",
+  "cast": [
+    "Raka.glb"
+  ],
+  "shots": [
+    { "id": "ambition", "start": 0, "end": 80, "direction": { "intent": "establish", "focus": 0 } },
+    { "id": "shutter", "start": 80, "end": 165, "direction": { "intent": "reveal", "focus": 0 } },
+    { "id": "chaos", "start": 165, "end": 265, "direction": { "intent": "reveal", "focus": 0 } },
+    { "id": "stunned", "start": 265, "end": 345, "direction": { "intent": "reaction", "focus": 0 } },
+    { "id": "boxes", "start": 345, "end": 440, "direction": { "intent": "insert", "focus": 0 } },
+    { "id": "fan", "start": 440, "end": 530, "direction": { "intent": "insert", "focus": 0 } },
+    { "id": "wire", "start": 530, "end": 625, "direction": { "intent": "insert", "focus": 0 } },
+    { "id": "carry", "start": 625, "end": 785, "direction": { "intent": "reveal", "focus": 0 } },
+    { "id": "resolve", "start": 785, "end": 900, "direction": { "intent": "reaction", "focus": 0 } },
+    { "id": "broom_pick", "start": 900, "end": 1020, "direction": { "intent": "insert", "focus": 0 } },
+    { "id": "sweep_wide", "start": 1020, "end": 1150, "direction": { "intent": "reveal", "focus": 0 } },
+    { "id": "sweep_low", "start": 1150, "end": 1270, "direction": { "intent": "insert", "focus": 0 } },
+    { "id": "dustpan", "start": 1270, "end": 1375, "direction": { "intent": "insert", "focus": 0 } },
+    { "id": "floor_clear", "start": 1375, "end": 1465, "direction": { "intent": "reveal", "focus": 0 } },
+    { "id": "find_table", "start": 1465, "end": 1560, "direction": { "intent": "reveal", "focus": 0 } },
+    { "id": "wobble", "start": 1560, "end": 1675, "direction": { "intent": "reveal", "focus": 0 } },
+    { "id": "shim_slide", "start": 1675, "end": 1765, "direction": { "intent": "insert", "focus": 0 } },
+    { "id": "level", "start": 1765, "end": 1845, "direction": { "intent": "reaction", "focus": 0 } },
+    { "id": "shoe_lesson", "start": 1845, "end": 1910, "direction": { "intent": "insert", "focus": 0 } },
+    { "id": "notebook", "start": 1910, "end": 1995, "direction": { "intent": "insert", "focus": 0 } },
+    { "id": "build_model", "start": 1995, "end": 2125, "direction": { "intent": "reveal", "focus": 0 } },
+    { "id": "pride", "start": 2125, "end": 2210, "direction": { "intent": "reaction", "focus": 0 } },
+    { "id": "rocket_hero", "start": 2210, "end": 2340, "direction": { "intent": "reveal", "focus": 0 } },
+    { "id": "ant_size", "start": 2340, "end": 2430, "direction": { "intent": "reaction", "focus": 0 } },
+    { "id": "moon_look", "start": 2430, "end": 2512, "direction": { "intent": "farewell", "focus": 0 } },
+    { "id": "title", "start": 2512, "end": 2586, "direction": { "intent": "farewell", "focus": 0 } }
+  ]
+}

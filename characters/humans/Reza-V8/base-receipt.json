@@ -1,0 +1,14 @@
+{
+  "nodes": 54,
+  "meshes": 6,
+  "primitives": 42,
+  "bones": 47,
+  "materials": 39,
+  "images": 36,
+  "textures": 36,
+  "verts": 334622,
+  "tris": 589178,
+  "bytes": 48362684,
+  "sourceBytes": 80479024,
+  "unusedNodesRemoved": true
+}

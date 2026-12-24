@@ -1,0 +1,174 @@
+{
+  "fps": 30,
+  "frames": 576,
+  "seed": 20190504,
+  "style": "anime-3d",
+  "design": "original",
+  "cast": [
+    "Bento-V15.glb"
+  ],
+  "set": "late-night personal office",
+  "mood": "night",
+  "audioMode": "foley-only",
+  "walks": {},
+  "acting": {},
+  "sceneContractRequired": true,
+  "shots": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 79,
+      "direction": {
+        "intent": "hook",
+        "motion": [
+          "sit",
+          "sink",
+          "notice"
+        ]
+      }
+    },
+    {
+      "id": "repair",
+      "start": 79,
+      "end": 98,
+      "direction": {
+        "intent": "repair",
+        "motion": [
+          "reach",
+          "unload",
+          "lever",
+          "sit"
+        ]
+      }
+    },
+    {
+      "id": "paddle",
+      "start": 98,
+      "end": 125,
+      "direction": {
+        "intent": "insert",
+        "motion": [
+          "hook",
+          "lift-paddle",
+          "release-weight"
+        ]
+      }
+    },
+    {
+      "id": "reset-lift",
+      "start": 125,
+      "end": 165,
+      "direction": {
+        "intent": "repair",
+        "motion": [
+          "reach",
+          "unload",
+          "lever",
+          "sit"
+        ]
+      }
+    },
+    {
+      "id": "reaction",
+      "start": 165,
+      "end": 228,
+      "direction": {
+        "intent": "reaction",
+        "motion": [
+          "sink",
+          "glance"
+        ]
+      }
+    },
+    {
+      "id": "reset",
+      "start": 228,
+      "end": 242,
+      "direction": {
+        "intent": "reset",
+        "motion": [
+          "reach",
+          "raise",
+          "lower"
+        ]
+      }
+    },
+    {
+      "id": "second-grip-detail",
+      "start": 242,
+      "end": 273,
+      "direction": {
+        "intent": "insert",
+        "motion": [
+          "grasp",
+          "unload",
+          "lift-handle"
+        ]
+      }
+    },
+    {
+      "id": "careful-reseat",
+      "start": 273,
+      "end": 310,
+      "direction": {
+        "intent": "reset",
+        "motion": [
+          "reach",
+          "raise",
+          "lower"
+        ]
+      }
+    },
+    {
+      "id": "reveal",
+      "start": 310,
+      "end": 329,
+      "direction": {
+        "intent": "reveal",
+        "motion": [
+          "type",
+          "sink",
+          "reaction"
+        ]
+      }
+    },
+    {
+      "id": "working-hands",
+      "start": 329,
+      "end": 368,
+      "direction": {
+        "intent": "insert",
+        "motion": [
+          "lower-wrists",
+          "type",
+          "rebound"
+        ]
+      }
+    },
+    {
+      "id": "final-descent",
+      "start": 368,
+      "end": 466,
+      "direction": {
+        "intent": "reveal",
+        "motion": [
+          "type",
+          "sink",
+          "reaction"
+        ]
+      }
+    },
+    {
+      "id": "payoff",
+      "start": 466,
+      "end": 576,
+      "direction": {
+        "intent": "payoff",
+        "motion": [
+          "type",
+          "hold"
+        ]
+      }
+    }
+  ]
+}

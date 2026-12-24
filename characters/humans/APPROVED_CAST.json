@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "updated": "2026-12-24",
+  "note": "Single source of truth for approved ProjectVideo human GLBs. Always prefer tier 'hero' for Tiredfolks productions. Legacy files are preserved strictly for historical continuity.",
+  "hero": [
+    {
+      "alias": "bento",
+      "file": "characters/humans/models/Bento-V15.glb",
+      "sizeMB": 34.66,
+      "tris": 309591,
+      "bones": 47,
+      "morphs": 14,
+      "pbrImages": 35,
+      "notes": "Default Bento. Original V12 hand silhouette, native 3-link fingers, 14 facial morphs, fitted beanie, knit sweater, faded denim, black boots."
+    },
+    {
+      "alias": "reza",
+      "file": "characters/humans/models/Reza-V9.glb",
+      "sizeMB": 41.04,
+      "tris": 452658,
+      "bones": 47,
+      "morphs": 14,
+      "pbrImages": 38,
+      "notes": "Default Reza. Smoothed brown Detroit cotton duck jacket with back yoke stitch, black tee, Poly Haven washed black denim with 2.8mm hem lip, decimated curls + feathered taper fade, 20 Lengyel tangents."
+    }
+  ],
+  "supporting": [
+    {
+      "alias": "hana",
+      "file": "characters/humans/models/Hana.glb",
+      "sizeMB": 16.52,
+      "tris": 437118,
+      "bones": 17,
+      "morphs": 2,
+      "pbrImages": 0,
+      "notes": "Hygiene pass complete (0 deadBVs, white sheen stripped, extras populated). Runtime finger articulation uses fallback bends; upgrade to 47-bone + PBR if starring alongside hero cast."
+    },
+    {
+      "alias": "sora",
+      "file": "characters/humans/models/Sora.glb",
+      "sizeMB": 11.99,
+      "tris": 313984,
+      "bones": 17,
+      "morphs": 2,
+      "pbrImages": 0,
+      "notes": "Hygiene pass complete (0 deadBVs, white sheen stripped, extras populated)."
+    },
+    {
+      "alias": "raka",
+      "file": "characters/humans/models/Raka.glb",
+      "sizeMB": 9.88,
+      "tris": 258132,
+      "bones": 17,
+      "morphs": 2,
+      "pbrImages": 0,
+      "notes": "Hygiene pass complete (0 deadBVs, white sheen stripped, extras populated)."
+    },
+    {
+      "alias": "ari",
+      "file": "characters/humans/models/Ari.glb",
+      "sizeMB": 15.74,
+      "tris": 429900,
+      "bones": 17,
+      "morphs": 4,
+      "pbrImages": 0,
+      "notes": "Hygiene pass complete (0 deadBVs, white sheen stripped, extras populated)."
+    },
+    {
+      "alias": "ibu",
+      "file": "characters/humans/models/Ibu.glb",
+      "sizeMB": 11.47,
+      "tris": 300712,
+      "bones": 17,
+      "morphs": 2,
+      "pbrImages": 0,
+      "notes": "Hygiene pass complete (0 deadBVs, white sheen stripped, extras populated)."
+    }
+  ],
+  "legacy_do_not_use_for_new_shorts": [
+    "Bento.glb",
+    "Bento-V4.glb",
+    "Bento-V5.glb",
+    "Bento-V6.glb",
+    "Bento-V7.glb",
+    "Bento-V9.glb",
+    "Bento-V10.glb",
+    "Bento-V11.glb",
+    "Bento-V12.glb",
+    "Reza-V8.glb",
+    "rani-base.glb",
+    "Rani-v4.glb"
+  ]
+}

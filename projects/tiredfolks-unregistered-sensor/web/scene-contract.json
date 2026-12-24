@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "checks": [
+    {
+      "id": "leaves/Bento/L",
+      "kind": "linear-panel",
+      "start": 659,
+      "end": 836,
+      "substeps": 2
+    },
+    {
+      "id": "leaves/Bento/R",
+      "kind": "linear-panel",
+      "start": 659,
+      "end": 836,
+      "substeps": 2
+    },
+    {
+      "id": "leaves/pigeon/L",
+      "kind": "linear-panel",
+      "start": 659,
+      "end": 836,
+      "substeps": 2
+    },
+    {
+      "id": "leaves/pigeon/R",
+      "kind": "linear-panel",
+      "start": 659,
+      "end": 836,
+      "substeps": 2
+    },
+    {
+      "id": "Bento/fingertip/glass",
+      "kind": "grip",
+      "start": 875,
+      "end": 891,
+      "pads": [
+        "index"
+      ],
+      "maxGapMM": 2.6,
+      "maxPenetrationMM": 1,
+      "maxDriftMM": 4.5
+    }
+  ]
+}

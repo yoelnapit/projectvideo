@@ -1,0 +1,35 @@
+[
+  {
+    "key": "water2",
+    "name": "water2-212177.mp3",
+    "title": "Freesound - Tap Water 1 by OwlStorm",
+    "author": "OwlStorm",
+    "source": "https://freesound.org/people/OwlStorm/sounds/212177/",
+    "publicPreview": "https://cdn.freesound.org/previews/212/212177_140737-hq.mp3",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "bytes": 279562,
+    "sha256": "72904aeeded959302f4ddcbbc48da98b6fcb52451bf811269df961e87cec3b84"
+  },
+  {
+    "key": "servo",
+    "name": "servo-520514.mp3",
+    "title": "Freesound - Small servo (arduino) by gpag1",
+    "author": "gpag1",
+    "source": "https://freesound.org/people/gpag1/sounds/520514/",
+    "publicPreview": "https://cdn.freesound.org/previews/520/520514_3268195-hq.mp3",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "bytes": 1325040,
+    "sha256": "5a8783ac13f17af146e56a09288f4af6822acd950ed836ec573e02d620126e61"
+  },
+  {
+    "key": "swish0",
+    "name": "swish0-855840.mp3",
+    "title": "Freesound - Whoosh - 60cm ish stick Best-of - Multitake Stereo by Sadiquecat",
+    "author": "Sadiquecat",
+    "source": "https://freesound.org/people/Sadiquecat/sounds/855840/",
+    "publicPreview": "https://cdn.freesound.org/previews/855/855840_5287430-hq.mp3",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "bytes": 1127040,
+    "sha256": "620f26d036b6b63141d288d71098f1d316318968e0f1e00d6c0af6a9bb5de2cb"
+  }
+]

@@ -1,0 +1,333 @@
+SERIAL: PROJECT LUNA
+EPISODE: 01
+JUDUL: Aku Mau Pindah ke Bulan
+ENGLISH TITLE: I'm Moving to the Moon
+
+GENRE: Komedi, Satire Sosial, Sci-Fi, Petualangan
+FORMAT: Monolog Personal Bilingual
+DURASI TARGET: 75–90 detik
+ASPECT RATIO: 9:16
+TEMA: Meninggalkan kehidupan lama dan memulai perjalanan baru
+SUASANA: Relatable, absurd, reflektif, optimistis
+EMOSI: Jenuh, frustrasi, penasaran, bersemangat, percaya diri
+VOICEOVER: Satu narator per versi bahasa
+PRODUKSI: Satu animasi master untuk kedua bahasa
+
+
+KARAKTER:
+
+AUTSURA:
+
+Gunakan model karakter Autsura yang sudah tersedia dalam ProjectVideo.
+
+Seorang pemuda pekerja kantoran yang mulai jenuh dengan rutinitas kehidupannya. Ia memiliki sifat humoris, sedikit keras kepala, imajinatif, dan berani mempunyai cita-cita yang tidak masuk akal.
+
+Pertahankan karakteristik dan identitas visual model aslinya.
+
+
+LOKASI:
+
+- Jalan perkotaan dengan lalu lintas padat.
+- Kantor tempat Autsura bekerja.
+- Rumah sederhana Autsura.
+- Ruang kerja pribadi Autsura.
+- Garasi belakang rumah yang belum digunakan sebagai bengkel.
+- Permukaan Bulan dalam imajinasi Autsura.
+
+
+PROPERTI:
+
+- Hape.
+- Laptop.
+- Meja dan kursi kerja.
+- Dokumen pekerjaan.
+- Buku catatan.
+- Pensil dan alat tulis.
+- Cangkir kopi.
+- Kardus dan barang-barang lama.
+- Rak sepatu buatan Autsura yang miring.
+- Beberapa pasang sepatu.
+
+
+NASKAH:
+
+
+[01] BATIN - AUTSURA
+
+INDONESIA:
+Awak mau pindah ke Bulan. Serius. Bukan liburan.
+
+ENGLISH:
+I'm moving to the Moon. Seriously. Not for a holiday.
+
+(Visual: Malam hari. Autsura berada di dekat jendela rumahnya. Ia memandang Bulan yang terlihat di langit sambil menikmati secangkir kopi.)
+
+(Aksi: Autsura sedikit menegakkan tubuhnya dan menatap Bulan dengan penuh keyakinan.)
+
+(Ekspresi: Sangat serius, seolah keputusannya merupakan sesuatu yang normal.)
+
+(Kamera: Perlihatkan Autsura dan Bulan dalam komposisi pembuka yang kuat. Jangan mulai dengan logo ataupun intro panjang.)
+
+
+[02] BATIN - AUTSURA
+
+INDONESIA:
+Udah capek kali hidup di Konoha ini. Pagi habis di jalan, siang di kantor, malam masih mikirin kerjaan. Pas gajian, belum sempat senang, tagihan udah datang duluan.
+
+ENGLISH:
+I'm tired of life down here. Mornings in traffic, days at work, evenings thinking about work. Before I can enjoy payday, the bills are already waiting.
+
+(Visual: Perlihatkan rangkaian rutinitas kehidupan Autsura.)
+
+(Aksi: Pada pagi hari, Autsura terjebak kemacetan. Ia menatap kendaraan yang tidak bergerak di depannya sambil sesekali melihat jam.)
+
+(SFX: Suara klakson dan kendaraan.)
+
+(Visual: Siang hari di kantor. Autsura duduk mengerjakan tugas di depan komputer.)
+
+(Aksi: Ia berhasil menyelesaikan setumpuk dokumen. Sebelum sempat beristirahat, rekan kerjanya datang dan meletakkan dokumen tambahan.)
+
+(Ekspresi: Autsura memaksakan senyum, kemudian menundukkan kepala dengan pasrah.)
+
+(Visual: Malam hari di rumah. Ia masih bekerja menggunakan laptop meskipun sudah mengenakan pakaian rumah.)
+
+(Aksi: Hapenya menerima notifikasi gaji. Autsura langsung tersenyum bahagia dan mengambil hape.)
+
+(Visual: Beberapa notifikasi pembayaran tagihan muncul secara berurutan. Saldo rekening berkurang drastis.)
+
+(Ekspresi: Senyum Autsura perlahan menghilang.)
+
+(Aksi: Ia meletakkan hape di meja dan bersandar di kursinya dengan wajah lelah.)
+
+
+[03] BATIN - AUTSURA
+
+INDONESIA:
+Kemarin awak sempat cari tempat tinggal baru. Di kota lain pun kayaknya hidup bakal gitu-gitu aja. Mau pindah negara, lihat harga tiket aja udah pusing.
+
+ENGLISH:
+Yesterday, I looked for somewhere else to live. Another city would probably be more of the same. Moving abroad? The ticket prices alone gave me a headache.
+
+(Visual: Autsura sedang mencari hunian di kota lain melalui laptop.)
+
+(Aksi: Ia melihat beberapa pilihan rumah dan apartemen. Setiap kali menemukan tempat yang menarik, ia memeriksa biaya sewanya.)
+
+(Ekspresi: Awalnya tertarik, kemudian mengerutkan dahi setelah melihat harganya.)
+
+(Aksi: Ia beralih mencari tiket penerbangan menuju luar negeri.)
+
+(Visual: Perlihatkan harga tiket pada layar, tanpa menggunakan informasi penerbangan atau merek nyata.)
+
+(Aksi: Autsura membandingkan harga tiket dengan saldo di hapenya.)
+
+(Ekspresi: Ia menghela napas, menutup laptop, kemudian mengusap wajahnya.)
+
+
+[04] BATIN - AUTSURA
+
+INDONESIA:
+Malam ini, pas lagi duduk dekat jendela, kulihat Bulan.
+
+Cantik kali dari sini.
+
+Terus kepikiran, kenapa nggak sekalian pindah ke sana?
+
+ENGLISH:
+Tonight, sitting by my window, I looked up at the Moon.
+
+Beautiful, isn't it?
+
+Then I thought, why not move there instead?
+
+(Visual: Kembali ke keadaan saat pembukaan. Autsura berada di dekat jendela dengan cangkir kopi yang sama.)
+
+(Aksi: Ia melihat keluar jendela, memperhatikan Bulan selama beberapa saat.)
+
+(Kamera: Perlihatkan Bulan dari sudut pandang Autsura, kemudian kembali ke wajahnya.)
+
+(Ekspresi: Wajah yang sebelumnya lelah mulai terlihat lebih tenang.)
+
+(Aksi: Ia memiringkan kepala sedikit. Alisnya perlahan terangkat. Senyum kecil mulai muncul karena mendapatkan ide.)
+
+(Musik: Nuansa reflektif berubah menjadi misterius dan penuh harapan.)
+
+
+[05] BATIN - AUTSURA
+
+INDONESIA:
+Kalau berhasil, mau kubangun rumah sendiri. Nggak perlu mewah. Cukup ada tempat tidur, dapur, sama jendela buat melihat Bumi.
+
+ENGLISH:
+If it works, I'll build my own house. Nothing fancy. Just a bed, a kitchen, and a window overlooking Earth.
+
+(Visual: Masuk ke dalam imajinasi Autsura.)
+
+(Visual: Sebuah rumah futuristik sederhana berdiri di permukaan Bulan. Rumah merupakan habitat tertutup yang melindungi penghuninya dari kondisi luar.)
+
+(Aksi: Dalam imajinasinya, Autsura berjalan memasuki rumah tersebut.)
+
+(Visual: Perlihatkan kamar tidur yang nyaman, dapur kecil, meja makan, dan ruang santai dengan jendela besar.)
+
+(Aksi: Autsura menyiapkan kopi di dapur, kemudian membawa cangkir menuju jendela.)
+
+(Visual: Planet Bumi terlihat di langit gelap dari balik jendela rumah.)
+
+(Ekspresi: Autsura terlihat damai dan bahagia.)
+
+(Aksi: Ia duduk santai sambil menikmati kopinya, tanpa melihat hape atau memikirkan pekerjaan.)
+
+(Jeda: Berikan ruang agar penonton ikut menikmati gambaran kehidupan yang diimpikan Autsura.)
+
+
+[06] BATIN - AUTSURA
+
+INDONESIA:
+Siapa tahu, suatu hari ada orang lain yang mau menyusul. Bisa jadi kita malah membangun satu kampung di sana.
+
+ENGLISH:
+Maybe one day, other people will join me. We might even build an entire village up there.
+
+(Visual: Masih dalam imajinasi Autsura. Pandangan bergerak menjauh dari rumahnya.)
+
+(Visual: Beberapa rumah tambahan mulai muncul di sekitar habitat pertamanya melalui transisi time-lapse imajinatif.)
+
+(Visual: Terlihat jalan penghubung, taman dalam kubah pelindung, tempat bercocok tanam, dan beberapa fasilitas sederhana.)
+
+(Aksi: Beberapa calon penghuni terlihat berjalan di kawasan permukiman yang terlindungi.)
+
+(Ekspresi: Autsura melihat perkembangan permukiman tersebut dengan wajah bangga.)
+
+(Kamera: Perlihatkan gambaran singkat potensi peradaban baru tanpa mengungkap seluruh desain kota.)
+
+(Visual: Imajinasi perlahan berakhir dan kembali ke rumah Autsura di Bumi.)
+
+
+[07] BATIN - AUTSURA
+
+INDONESIA:
+Tapi jangan jauh-jauh dulu. Untuk sampai ke Bulan, awak butuh roket. Dan sekarang, awak bahkan belum tahu harus mulai dari mana.
+
+ENGLISH:
+But let's not get ahead of ourselves. To reach the Moon, I'll need a rocket. And right now, I don't even know where to begin.
+
+(Aksi: Autsura meletakkan cangkir kopi di meja dekat jendela, kemudian berjalan menuju ruang kerjanya.)
+
+(Aksi: Ia mengambil sebuah buku catatan dan pensil, lalu duduk di kursi.)
+
+(Aksi: Pada halaman pertama, ia menggambar konsep rumah impiannya di Bulan. Pada halaman berikutnya, ia mencoba menggambar sebuah roket.)
+
+(Ekspresi: Ia terlihat sangat percaya diri ketika mulai menggambar.)
+
+(Visual: Setelah selesai, gambar roket tersebut terlihat sangat sederhana dan kurang proporsional.)
+
+(Aksi: Autsura membandingkan gambar buatannya dengan ilustrasi kendaraan luar angkasa pada laptop.)
+
+(Ekspresi: Ia terdiam, menggaruk kepala, kemudian menyadari bahwa pengetahuannya masih sangat terbatas.)
+
+
+[08] BATIN - AUTSURA
+
+INDONESIA:
+Jadi malam ini, kubersihkan meja, kubuka buku, dan mulai belajar. Besok, garasi belakang rumah mau kujadikan bengkel.
+
+ENGLISH:
+So tonight, I'm clearing my desk, opening my books, and getting to work. Tomorrow, my garage becomes a workshop.
+
+(Aksi: Autsura mulai memindahkan dokumen pekerjaan dan barang-barang yang berserakan dari meja ke tempat penyimpanan.)
+
+(Aksi: Ia menyusun beberapa buku di atas meja, menyiapkan alat tulis, dan membuka laptop.)
+
+(Visual: Ia mulai membaca materi pengantar astronomi dan prinsip umum perjalanan luar angkasa. Hindari memperlihatkan tutorial atau rancangan teknis roket yang dapat diterapkan di dunia nyata.)
+
+(Aksi: Sesekali ia mencatat informasi penting, memperbaiki sketsa, dan mengamati ilustrasi kendaraan luar angkasa.)
+
+(Visual: Autsura berhenti sebentar, berdiri dari kursinya, kemudian berjalan menuju garasi belakang rumah.)
+
+(Aksi: Ia membuka pintu garasi.)
+
+(Visual: Garasi masih berantakan. Terdapat kardus, perabot lama, debu, dan beberapa barang yang tidak terpakai.)
+
+(Aksi: Ia memperhatikan seluruh ruangan, kemudian membayangkannya sebagai bengkel tempat roket pertamanya akan dibuat.)
+
+(Ekspresi: Bukannya kecewa melihat kondisi garasi, Autsura justru semakin bersemangat.)
+
+(Musik: Nuansa petualangan yang optimistis.)
+
+
+[09] BATIN - AUTSURA
+
+INDONESIA:
+Semangat kali awak.
+
+Padahal minggu lalu, rak sepatu aja masih miring kubuat.
+
+ENGLISH:
+I'm feeling pretty confident.
+
+Last week, I couldn't even build a shoe rack properly.
+
+(Visual: Autsura berdiri di dalam garasi dengan kedua tangan di pinggang, memperhatikan tempat yang akan dijadikannya bengkel.)
+
+(Ekspresi: Bangga dan percaya diri.)
+
+(Jeda: Berikan kesempatan kepada penonton untuk merasakan besarnya ambisi karakter.)
+
+(Visual: Perhatian beralih ke sebuah rak sepatu buatan Autsura yang berdiri miring di sudut garasi.)
+
+(Aksi: Salah satu sepatu perlahan bergeser akibat kemiringan rak, kemudian jatuh ke lantai.)
+
+(SFX: Suara sepatu jatuh.)
+
+(Aksi: Autsura menoleh ke rak sepatu.)
+
+(Ekspresi: Datar, sedikit malu, tetapi tidak kehilangan kepercayaan dirinya.)
+
+(Aksi: Ia mengambil sepatu yang jatuh dan meletakkannya kembali ke rak.)
+
+(Aksi: Ia kembali memperhatikan garasi dengan penuh keyakinan.)
+
+
+ENDING:
+
+Autsura membuka pintu garasi lebih lebar dan bersiap menjadikan tempat tersebut sebagai bengkel pribadinya.
+
+Perlihatkan suasana malam dengan Bulan yang masih terlihat di langit.
+
+Cut to black.
+
+Teks penutup:
+
+PROJECT LUNA
+DAY 01
+
+Tidak ada dialog tambahan setelah punchline.
+
+
+KONTINUITAS SERIAL:
+
+- Simpan rumah, ruang kerja, garasi, dan seluruh properti sebagai aset permanen.
+- Garasi masih berantakan pada akhir episode pertama.
+- Pembersihan dan pembangunan bengkel dilakukan pada episode selanjutnya.
+- Autsura baru mempelajari dasar perjalanan luar angkasa.
+- Roket belum mulai dibangun.
+- Buku catatan dan sketsa pertama harus dipertahankan.
+- Rumah dan permukiman di Bulan masih sebatas imajinasi.
+- Desain rumah impian dapat digunakan sebagai dasar pembangunan habitat ketika Autsura benar-benar sampai di Bulan.
+- Rak sepatu miring dapat menjadi lelucon berulang dalam serial.
+
+
+SINKRONISASI BILINGUAL:
+
+Gunakan satu animasi master untuk kedua bahasa.
+
+Selaraskan narasi Indonesia dan Inggris berdasarkan setiap bagian kejadian, bukan hanya durasi total.
+
+Seluruh voiceover merupakan suara batin Autsura sehingga tidak membutuhkan lip sync.
+
+Berikan waktu yang cukup untuk menunjukkan tindakan dan reaksi, terutama ketika saldo rekening berkurang, imajinasi rumah di Bulan, pembukaan garasi, dan sepatu yang jatuh.
+
+Apabila jeda rekaman tidak mencukupi, tambahkan keheningan tanpa mengubah kecepatan suara narator.
+
+Gunakan musik dan efek suara yang identik.
+
+Subtitle dibuat secara terpisah sesuai versi bahasa.

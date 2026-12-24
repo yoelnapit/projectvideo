@@ -1,0 +1,119 @@
+{
+  "fps": 30,
+  "frames": 660,
+  "seed": 986170,
+  "mood": "golden",
+  "design": "original",
+  "cast": [
+    "Bento-V7.glb"
+  ],
+  "style": "anime-3d",
+  "walks": {},
+  "acting": {},
+  "shots": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 61,
+      "mode": "anime-3d",
+      "speaker": "Bento",
+      "direction": {
+        "intent": "establish",
+        "motion": [
+          "walk"
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "start": 61,
+      "end": 108,
+      "mode": "anime-3d",
+      "speaker": "Bento",
+      "direction": {
+        "intent": "establish",
+        "motion": [
+          "walk"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "start": 108,
+      "end": 206,
+      "mode": "anime-3d",
+      "speaker": "Bento",
+      "direction": {
+        "intent": "dialogue",
+        "motion": [
+          "action"
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "start": 206,
+      "end": 307,
+      "mode": "anime-3d",
+      "speaker": "Bento",
+      "direction": {
+        "intent": "insert",
+        "motion": [
+          "action"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "start": 307,
+      "end": 437,
+      "mode": "anime-3d",
+      "speaker": "Bento",
+      "direction": {
+        "intent": "reveal",
+        "motion": [
+          "action"
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "start": 437,
+      "end": 506,
+      "mode": "anime-3d",
+      "speaker": "Bento",
+      "direction": {
+        "intent": "reaction",
+        "motion": [
+          "action"
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "start": 506,
+      "end": 577,
+      "mode": "anime-3d",
+      "speaker": "Bento",
+      "direction": {
+        "intent": "reveal",
+        "motion": [
+          "action"
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "start": 577,
+      "end": 660,
+      "mode": "anime-3d",
+      "speaker": "Bento",
+      "direction": {
+        "intent": "reaction",
+        "motion": [
+          "action"
+        ]
+      }
+    }
+  ]
+}

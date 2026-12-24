@@ -1,0 +1,38 @@
+{
+  "title": "Nyaris Jatuh",
+  "fps": 30,
+  "frames": 300,
+  "seed": 205,
+  "mood": "golden",
+  "design": "original",
+  "style": "anime-3d",
+  "cast": [
+    "Ari.glb"
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 93,
+      "direction": {
+        "intent": "establish"
+      },
+      "beat": "Ari menarik catatan dari bawah buku."
+    },
+    {
+      "start": 93,
+      "end": 182,
+      "direction": {
+        "intent": "insert"
+      },
+      "beat": "Buku meluncur dan tertahan telapak terbuka."
+    },
+    {
+      "start": 182,
+      "end": 300,
+      "direction": {
+        "intent": "reaction"
+      },
+      "beat": "Ari tersenyum lega, lalu mengamankan buku."
+    }
+  ]
+}

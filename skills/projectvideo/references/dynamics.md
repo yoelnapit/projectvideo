@@ -1,0 +1,11 @@
+# Motion and production checks
+
+Use the current new-project template and compile scene.json or story.json. No music by default.
+
+- Flat walk and walk with jog:true automatically layer light CMU upper-body motion from kit/motion over procedural leg IK. For example {"actor":0,"walk":{"distance":1.08,"jog":true}} over two seconds. Set walk.mocap=false or motionBank=false to opt out. Explicit captures override the default. For manual timing use "captures":{"Bento":{"library":"lift","gain":0.2,"start":0}}. Available walk, jog, lift, sit. One take fades at its end. Author actual limb contacts and root motion separately. Preserve source credits in kit/motion/README.md.
+- Use lookAtActor with another staged human index for approximate eyelines on the straight walk lane. Explicit lookAt overrides must replace lookAtActor. Manual targets are best for seated partners. Layer speech, emotion, a carry prop and walking only when hands and feet are compatible. Inspect seated hands, jaw, shoes, and hem at transitions.
+- Match identity with characters/humans/performance.json. Adjust armScale 0.75–1.25, posture within ±0.07 and headBias within ±0.08 radians in scene personality. Preserve original rigs.
+- For an office use set loft and layout office. Keep the central aisle clear. Use rack for focus breathing and optional camera.shutter 0–3 for a subtle horizontal smear on pans. Adaptive defocus is automatic.
+- Use camera.autoExposure=true only for shots without intentional high or low key lighting. The renderer trials a bounded correction on the middle frame and keeps it only if luminance improves without increasing clipped pixels. Inspect work/render-review.json for device and trials. Check all other frames too.
+- Run node kit/tools/benchmark.mjs for the seven-scenario audit. Add --visual for one draft image per case. Review .cache/studio-benchmark/history.jsonl and .cache/production/exports.jsonl. These are local append-only logs. Never substitute historic results for the current full audit. Only use a verified narrated export for final delivery.
+- The compiler verifies source and output hashes before reuse. The brief command limits output to 2200 characters by default. Adjust PROJECTVIDEO_BRIEF_CHARS if needed. A character limit is not an exact token count.

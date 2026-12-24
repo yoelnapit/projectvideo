@@ -1,0 +1,98 @@
+{
+  "fps": 30,
+  "frames": 2382,
+  "seed": 344062,
+  "mood": "night",
+  "design": "original",
+  "style": "anime-3d",
+  "cast": [
+    "Raka.glb",
+    "Reza-V8.glb",
+    "Ibu.glb"
+  ],
+  "walks": {},
+  "acting": {},
+  "jumps": {},
+  "reactions": {},
+  "gravity": 9.81,
+  "shots": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 461,
+      "mode": "anime-3d",
+      "speaker": "Raka",
+      "direction": {
+        "intent": "establish",
+        "motion": [
+          "idle"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "start": 461,
+      "end": 737,
+      "mode": "anime-3d",
+      "speaker": "Raka",
+      "direction": {
+        "intent": "dialogue",
+        "motion": [
+          "idle"
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "start": 737,
+      "end": 1205,
+      "mode": "anime-3d",
+      "speaker": "Raka",
+      "direction": {
+        "intent": "reveal",
+        "motion": [
+          "idle"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "start": 1205,
+      "end": 1490,
+      "mode": "anime-3d",
+      "speaker": "Raka",
+      "direction": {
+        "intent": "reaction",
+        "motion": [
+          "idle"
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "start": 1490,
+      "end": 2040,
+      "mode": "anime-3d",
+      "speaker": "Raka",
+      "direction": {
+        "intent": "reveal",
+        "motion": [
+          "idle"
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "start": 2040,
+      "end": 2382,
+      "mode": "anime-3d",
+      "speaker": "Raka",
+      "direction": {
+        "intent": "farewell",
+        "motion": [
+          "idle"
+        ]
+      }
+    }
+  ]
+}

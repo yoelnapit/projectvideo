@@ -1,0 +1,20 @@
+{
+  "key": "75298f98c5011f19f5766e53e6d9252d46fdde8dfd647dfb2d8209796510fcda",
+  "source": "dd639e8faee6548170911d5d71885e8e930b1cca019713e0b3f70fa134ddb0ab",
+  "dna": {
+    "id": "sample-tall",
+    "height": 1.86,
+    "build": 0.9,
+    "age": 22,
+    "posture": -0.02,
+    "jaw": 1,
+    "nose": 1,
+    "eyes": 1,
+    "face": 0.98,
+    "hair": "crop",
+    "outfit": "fitted",
+    "pants": "taper",
+    "shoes": "low"
+  },
+  "digest": "42e22d33e45781fb96eece2c5ad2f332745642babce567506724874d4b0c87c5"
+}

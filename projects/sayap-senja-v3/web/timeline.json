@@ -1,0 +1,76 @@
+{
+  "fps": 30,
+  "frames": 300,
+  "style": "anime-3d",
+  "cast": [
+    "Hana.glb",
+    "Sora.glb"
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 103,
+      "direction": {
+        "intent": "establish",
+        "angles": [
+          20,
+          16
+        ],
+        "fov": 39,
+        "minDistance": 4.35,
+        "y": 1.08,
+        "elevation": 3
+      }
+    },
+    {
+      "id": 2,
+      "start": 103,
+      "end": 179,
+      "direction": {
+        "intent": "reveal",
+        "angles": [
+          0,
+          1
+        ],
+        "fov": 31,
+        "minDistance": 4.66,
+        "y": 1.06,
+        "elevation": 1
+      }
+    },
+    {
+      "id": 3,
+      "start": 179,
+      "end": 239,
+      "direction": {
+        "intent": "reaction",
+        "angles": [
+          7,
+          4
+        ],
+        "fov": 28,
+        "minDistance": 2.68,
+        "y": 1.26,
+        "elevation": 2
+      }
+    },
+    {
+      "id": 4,
+      "start": 239,
+      "end": 300,
+      "direction": {
+        "intent": "farewell",
+        "angles": [
+          12,
+          8
+        ],
+        "fov": 36,
+        "minDistance": 4.18,
+        "y": 1.17,
+        "elevation": 1
+      }
+    }
+  ]
+}
+

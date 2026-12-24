@@ -1,0 +1,23 @@
+{
+  "key": "a87c14f70c483ef9750c9e310b8594dad924820613a6ae1aa12f6fbadc603433",
+  "source": "dd639e8faee6548170911d5d71885e8e930b1cca019713e0b3f70fa134ddb0ab",
+  "dna": {
+    "id": "sari",
+    "height": 1.59,
+    "build": 1.08,
+    "age": 45,
+    "posture": 0.035,
+    "jaw": 1.09,
+    "nose": 1.1,
+    "eyes": 0.96,
+    "face": 1.03,
+    "hair": "waves",
+    "outfit": "parka",
+    "pants": "wide",
+    "shoes": "high",
+    "hairColor": "#322835",
+    "coat": "#723850",
+    "scarf": "#e6a741"
+  },
+  "digest": "0267f9c91dadc17002c0ed1c7a7896c582cf3dd7b0190cafd687ae76400bd74e"
+}

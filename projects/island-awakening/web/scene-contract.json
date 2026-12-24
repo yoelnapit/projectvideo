@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "checks": [
+    {
+      "id": "reza.flashlight",
+      "kind": "grip",
+      "start": 1351,
+      "end": 1976,
+      "pads": [
+        "Thumb",
+        "Middle"
+      ],
+      "maxGapMM": 6,
+      "maxPenetrationMM": 5,
+      "maxDriftMM": 2.5,
+      "opposition": {
+        "pads": [
+          "Thumb",
+          "Middle"
+        ],
+        "minDegrees": 75
+      }
+    }
+  ]
+}

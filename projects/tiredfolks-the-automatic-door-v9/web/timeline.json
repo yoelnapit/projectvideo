@@ -1,0 +1,105 @@
+{
+  "fps": 30,
+  "frames": 594,
+  "seed": 541882,
+  "mood": "golden",
+  "design": "original",
+  "style": "anime-3d",
+  "quality": "final",
+  "cast": [
+    "Bento-V15.glb",
+    "Ari.glb"
+  ],
+  "walks": {},
+  "acting": {},
+  "jumps": {},
+  "reactions": {},
+  "gravity": 9.81,
+  "shots": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 59,
+      "mode": "anime-3d",
+      "direction": {
+        "intent": "establish",
+        "motion": [
+          "walk",
+          "recoil"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "start": 59,
+      "end": 164,
+      "mode": "anime-3d",
+      "direction": {
+        "intent": "reveal",
+        "motion": [
+          "stepBack",
+          "recheck"
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "start": 164,
+      "end": 255,
+      "mode": "anime-3d",
+      "direction": {
+        "intent": "reaction",
+        "motion": [
+          "lookUp",
+          "wave"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "start": 255,
+      "end": 419,
+      "mode": "anime-3d",
+      "direction": {
+        "intent": "reveal",
+        "motion": [
+          "makeRoom",
+          "AriWalk",
+          "doorOpen",
+          "hurry",
+          "doorClose",
+          "brake"
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "start": 419,
+      "end": 491,
+      "mode": "anime-3d",
+      "direction": {
+        "intent": "reaction",
+        "motion": [
+          "follow",
+          "brake",
+          "doorClose"
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "start": 491,
+      "end": 594,
+      "mode": "anime-3d",
+      "direction": {
+        "intent": "farewell",
+        "motion": [
+          "lookAtDoor",
+          "exhale",
+          "giveUp"
+        ]
+      }
+    }
+  ],
+  "sceneContractRequired": true
+}

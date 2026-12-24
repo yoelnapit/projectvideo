@@ -1,0 +1,234 @@
+{
+  "personality": {
+    "Bento-V7-0": {
+      "armScale": 0.93,
+      "posture": 0.014,
+      "headBias": -0.009,
+      "energy": 0.36,
+      "fatigue": 0.24
+    },
+    "Raka-1": {
+      "armScale": 0.96,
+      "posture": 0.032,
+      "headBias": -0.028,
+      "energy": 0.28,
+      "fatigue": 0.62
+    }
+  },
+  "fps": 30,
+  "frames": 720,
+  "seed": 40412,
+  "mood": "night",
+  "set": "loft",
+  "weather": "clear",
+  "landmark": "none",
+  "design": "studio",
+  "gravity": 9.81,
+  "style": "anime-3d",
+  "cast": [
+    "Bento-V7.glb",
+    "Raka.glb"
+  ],
+  "walks": {
+    "Bento-V7-0": {
+      "startFrame": 360,
+      "frames": 105,
+      "distance": 0.62,
+      "stride": 0.42,
+      "cadence": 1.15
+    }
+  },
+  "acting": {
+    "Raka-1": [
+      {
+        "start": 0,
+        "end": 180,
+        "ease": 8,
+        "gesture": "type",
+        "smile": 0,
+        "lookAt": [-0.98, 0.94, -0.62]
+      },
+      {
+        "start": 270,
+        "end": 360,
+        "ease": 10,
+        "gesture": "rest",
+        "smile": 0,
+        "lookAt": [-0.98, 0.94, -0.62]
+      },
+      {
+        "start": 555,
+        "end": 645,
+        "ease": 12,
+        "gesture": "rest",
+        "smile": 0.38,
+        "lookAtActor": "Bento-V7-0"
+      },
+      {
+        "start": 645,
+        "end": 720,
+        "ease": 10,
+        "gesture": "open",
+        "smile": 0.46,
+        "lookAtActor": "Bento-V7-0"
+      }
+    ],
+    "Bento-V7-0": [
+      {
+        "start": 180,
+        "end": 270,
+        "ease": 12,
+        "gesture": "rest",
+        "smile": 0.05,
+        "lookAtActor": "Raka-1"
+      },
+      {
+        "start": 475,
+        "end": 545,
+        "ease": 10,
+        "gesture": "point",
+        "smile": 0.08,
+        "lookAt": [-0.78, 0.92, -0.78]
+      },
+      {
+        "start": 555,
+        "end": 720,
+        "ease": 12,
+        "gesture": "rest",
+        "smile": 0.28,
+        "lookAtActor": "Raka-1"
+      }
+    ]
+  },
+  "jumps": {},
+  "reactions": {},
+  "shots": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 90,
+      "mode": "anime-3d",
+      "speaker": "Raka",
+      "direction": {
+        "intent": "establish",
+        "grade": "warm",
+        "angles": [16, 10, -10],
+        "elevation": 0.08,
+        "dolly": 0.14,
+        "fov": 42,
+        "minDistance": 3.5,
+        "motion": ["establish"]
+      }
+    },
+    {
+      "id": 2,
+      "start": 90,
+      "end": 180,
+      "mode": "anime-3d",
+      "speaker": "Raka",
+      "direction": {
+        "intent": "insert",
+        "grade": "warm",
+        "customCamera": "deskInsert",
+        "motion": ["insert"]
+      }
+    },
+    {
+      "id": 3,
+      "start": 180,
+      "end": 270,
+      "mode": "anime-3d",
+      "speaker": "Bento",
+      "direction": {
+        "intent": "reaction",
+        "focus": "Bento-V7-0",
+        "portrait": true,
+        "grade": "neutral",
+        "angles": [-18, -10, 12],
+        "elevation": 0.06,
+        "minDistance": 1.35,
+        "motion": ["hold"]
+      }
+    },
+    {
+      "id": 4,
+      "start": 270,
+      "end": 360,
+      "mode": "anime-3d",
+      "speaker": "Raka",
+      "direction": {
+        "intent": "dialogue",
+        "focus": "Raka-1",
+        "portrait": true,
+        "grade": "warm",
+        "angles": [20, 12, -8],
+        "elevation": 0.05,
+        "minDistance": 1.35,
+        "motion": ["hold"]
+      }
+    },
+    {
+      "id": 5,
+      "start": 360,
+      "end": 465,
+      "mode": "anime-3d",
+      "speaker": "Bento",
+      "direction": {
+        "intent": "establish",
+        "grade": "warm",
+        "angles": [24, 16, -12],
+        "elevation": 0.06,
+        "dolly": -0.08,
+        "minDistance": 2.9,
+        "motion": ["walk"]
+      }
+    },
+    {
+      "id": 6,
+      "start": 465,
+      "end": 555,
+      "mode": "anime-3d",
+      "speaker": "Bento",
+      "direction": {
+        "intent": "insert",
+        "grade": "cool",
+        "customCamera": "lampSwitch",
+        "motion": ["insert"]
+      }
+    },
+    {
+      "id": 7,
+      "start": 555,
+      "end": 645,
+      "mode": "anime-3d",
+      "speaker": "Raka",
+      "direction": {
+        "intent": "reaction",
+        "focus": "Raka-1",
+        "portrait": true,
+        "grade": "cool",
+        "angles": [16, 10, -8],
+        "elevation": 0.04,
+        "minDistance": 1.3,
+        "motion": ["hold"]
+      }
+    },
+    {
+      "id": 8,
+      "start": 645,
+      "end": 720,
+      "mode": "anime-3d",
+      "speaker": "Raka",
+      "direction": {
+        "intent": "farewell",
+        "grade": "cool",
+        "angles": [-8, 8, 16],
+        "elevation": 0.1,
+        "dolly": -0.22,
+        "fov": 42,
+        "minDistance": 3.6,
+        "motion": ["pullback"]
+      }
+    }
+  ]
+}

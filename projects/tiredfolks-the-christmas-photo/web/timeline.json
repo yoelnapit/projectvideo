@@ -1,0 +1,156 @@
+{
+  "fps": 30,
+  "frames": 600,
+  "seed": 162639,
+  "cast": [
+    "Bento-V7.glb"
+  ],
+  "style": "anime-3d",
+  "mood": "golden",
+  "design": "original",
+  "set": "loft",
+  "weather": "clear",
+  "gravity": 9.81,
+  "walks": {},
+  "acting": {},
+  "reactions": {},
+  "jumps": {},
+  "personality": {
+    "Bento-V7-0": {
+      "energy": 0.44,
+      "fatigue": 0.26
+    }
+  },
+  "shots": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 41,
+      "mode": "anime-3d",
+      "speaker": "Bento-V7",
+      "direction": {
+        "intent": "insert"
+      }
+    },
+    {
+      "id": 2,
+      "start": 41,
+      "end": 102,
+      "mode": "anime-3d",
+      "speaker": "Bento-V7",
+      "direction": {
+        "intent": "establish"
+      }
+    },
+    {
+      "id": 3,
+      "start": 102,
+      "end": 120,
+      "mode": "anime-3d",
+      "speaker": "Bento-V7",
+      "direction": {
+        "intent": "reaction"
+      }
+    },
+    {
+      "id": 4,
+      "start": 120,
+      "end": 148,
+      "mode": "anime-3d",
+      "speaker": "Bento-V7",
+      "direction": {
+        "intent": "reveal"
+      }
+    },
+    {
+      "id": 5,
+      "start": 148,
+      "end": 192,
+      "mode": "anime-3d",
+      "speaker": "Bento-V7",
+      "direction": {
+        "intent": "insert"
+      }
+    },
+    {
+      "id": 6,
+      "start": 192,
+      "end": 242,
+      "mode": "anime-3d",
+      "speaker": "Bento-V7",
+      "direction": {
+        "intent": "reaction"
+      }
+    },
+    {
+      "id": 7,
+      "start": 242,
+      "end": 269,
+      "mode": "anime-3d",
+      "speaker": "Bento-V7",
+      "direction": {
+        "intent": "reaction"
+      }
+    },
+    {
+      "id": 8,
+      "start": 269,
+      "end": 295,
+      "mode": "anime-3d",
+      "speaker": "Bento-V7",
+      "direction": {
+        "intent": "reveal"
+      }
+    },
+    {
+      "id": 9,
+      "start": 295,
+      "end": 352,
+      "mode": "anime-3d",
+      "speaker": "Bento-V7",
+      "direction": {
+        "intent": "insert"
+      }
+    },
+    {
+      "id": 10,
+      "start": 352,
+      "end": 419,
+      "mode": "anime-3d",
+      "speaker": "Bento-V7",
+      "direction": {
+        "intent": "establish"
+      }
+    },
+    {
+      "id": 11,
+      "start": 419,
+      "end": 481,
+      "mode": "anime-3d",
+      "speaker": "Bento-V7",
+      "direction": {
+        "intent": "reaction"
+      }
+    },
+    {
+      "id": 12,
+      "start": 481,
+      "end": 541,
+      "mode": "anime-3d",
+      "speaker": "Bento-V7",
+      "direction": {
+        "intent": "insert"
+      }
+    },
+    {
+      "id": 13,
+      "start": 541,
+      "end": 600,
+      "mode": "anime-3d",
+      "speaker": "Bento-V7",
+      "direction": {
+        "intent": "reveal"
+      }
+    }
+  ]
+}

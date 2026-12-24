@@ -1,0 +1,148 @@
+{
+  "source": "characters/humans/models/Bento-V15.glb",
+  "sourceSha256": "bb474fcb78a5b13682d1258f65f55a7fb9a2c70ace5bee6935a8498aeca78e24",
+  "bones": 47,
+  "faceMorphs": [
+    "Blink",
+    "Smile",
+    "Frown",
+    "Tired",
+    "Concern",
+    "MouthOpen",
+    "LookLeft",
+    "LookRight",
+    "LookUp",
+    "LookDown",
+    "TiredEyes",
+    "SquintLeft",
+    "SquintRight",
+    "EyesWide"
+  ],
+  "sculpted": [
+    [
+      "FacePeach",
+      39936,
+      21.692193480637346
+    ],
+    [
+      "SoftPeach",
+      5546,
+      22.719709581222236
+    ],
+    [
+      "Ivory",
+      882,
+      14.390332623205127
+    ],
+    [
+      "WarmEspresso",
+      2310,
+      14.834400161398886
+    ],
+    [
+      "WarmAmberIris",
+      738,
+      14.254591170886954
+    ],
+    [
+      "AmberRing",
+      738,
+      12.43317114735379
+    ],
+    [
+      "Pupil",
+      738,
+      12.639311592393662
+    ],
+    [
+      "Catchlight",
+      1476,
+      10.87843626538583
+    ],
+    [
+      "LidCrease",
+      892,
+      15.26963558311561
+    ],
+    [
+      "WarmBrow",
+      292,
+      19.377884891723145
+    ],
+    [
+      "MouthLine",
+      245,
+      10.57698067711589
+    ],
+    [
+      "WarmLip",
+      315,
+      10.58644199013454
+    ],
+    [
+      "BootLeather",
+      1254,
+      12.54822313785553
+    ],
+    [
+      "BootLining",
+      176,
+      9.893462061882019
+    ],
+    [
+      "BootSole",
+      1210,
+      10.699905623055924
+    ],
+    [
+      "BootMidsole",
+      270,
+      10.684647543594126
+    ],
+    [
+      "BootWelt",
+      360,
+      10.684647543594126
+    ],
+    [
+      "BootTrim",
+      1426,
+      14.098763465881348
+    ],
+    [
+      "BuckleBrass",
+      7152,
+      8.355222952966939
+    ],
+    [
+      "BootLace",
+      2000,
+      10.845955406314632
+    ],
+    [
+      "BootWeltStitch",
+      3696,
+      10.565600754533046
+    ],
+    [
+      "Bento black wool",
+      28990,
+      79.06260279957205
+    ],
+    [
+      "Bento charcoal rib",
+      10626,
+      76.8101357271548
+    ],
+    [
+      "Bento washed indigo denim",
+      6310,
+      11.757322380937781
+    ]
+  ],
+  "newHairVertices": 31089,
+  "newTrimPrimitives": 149,
+  "materials": 43,
+  "embeddedImages": 63,
+  "bytes": 81166656
+}

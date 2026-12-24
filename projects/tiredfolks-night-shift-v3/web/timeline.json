@@ -1,0 +1,90 @@
+{
+  "title": "My Brain Works the Night Shift",
+  "brand": "tiredfolks",
+  "fps": 30,
+  "frames": 600,
+  "seed": 1289,
+  "mood": "golden",
+  "design": "original",
+  "style": "anime-3d",
+  "cast": [
+    "Bento-V4.glb",
+    "Ari.glb",
+    "Hana.glb"
+  ],
+  "revision": 3,
+  "shots": [
+    {
+      "start": 0,
+      "end": 24,
+      "direction": {
+        "intent": "insert"
+      },
+      "beat": "3:07 AM, distant room tone"
+    },
+    {
+      "start": 24,
+      "end": 105,
+      "direction": {
+        "intent": "reaction"
+      },
+      "beat": "Bento starts to drift off before the projector cuts on"
+    },
+    {
+      "start": 105,
+      "end": 130,
+      "direction": {
+        "intent": "insert"
+      },
+      "beat": "THE WAVE"
+    },
+    {
+      "start": 130,
+      "end": 236,
+      "direction": {
+        "intent": "establish"
+      },
+      "beat": "Bento thinks the greeting is for him"
+    },
+    {
+      "start": 236,
+      "end": 348,
+      "direction": {
+        "intent": "reveal"
+      },
+      "beat": "Ari crosses past and greets Hana, who answers"
+    },
+    {
+      "start": 348,
+      "end": 460,
+      "direction": {
+        "intent": "reaction"
+      },
+      "beat": "Bento goes still, loses his smile, then slowly lowers his hand"
+    },
+    {
+      "start": 460,
+      "end": 518,
+      "direction": {
+        "intent": "reaction"
+      },
+      "beat": "Bento back in the bedroom, tired and mortified"
+    },
+    {
+      "start": 518,
+      "end": 576,
+      "direction": {
+        "intent": "insert"
+      },
+      "beat": "NEXT SLIDE / 2 of 347"
+    },
+    {
+      "start": 576,
+      "end": 600,
+      "direction": {
+        "intent": "farewell"
+      },
+      "beat": "Matching clock loops into the opening"
+    }
+  ]
+}
