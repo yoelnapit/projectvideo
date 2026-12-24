@@ -1,7 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { Group } from '../engine/lib/three.module.js';
-import { seatContacts, inspectSeatedPose } from '../engine/seated-rig.js';
+import { seatContacts, inspectSeatedPose, seatedIdlePose } from '../engine/seated-rig.js';
+
+test('seatedIdlePose tucks arms naturally instead of outward T-pose and grounds drop', () => {
+  const base = { arms: { L: { raise: 0, out: 0.2 }, R: { raise: 0, out: 0.2 } }, tilt: 0, pitch: 0 };
+  const lap = seatedIdlePose(base, { restHeight: 0.56, seatTop: 0.45, hands: 'lap', seconds: 1.2 });
+  assert.ok(lap.drop > 0.06 && lap.drop < 0.12);
+  assert.ok(lap.arms.L.out < 0 && lap.arms.R.out < 0);
+  assert.equal(lap.arms.L.fingers.length, 5);
+  assert.equal(lap.feet.L.lift, 0);
+  const tbl = seatedIdlePose(base, { hands: 'table', seconds: 0.5 });
+  assert.ok(tbl.arms.R.swing > lap.arms.R.swing);
+});
 
 test('seatContacts produces grounded pose passing inspectSeatedPose', () => {
   const chair = new Group();

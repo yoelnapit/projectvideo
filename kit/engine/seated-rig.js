@@ -60,3 +60,42 @@ export function inspectSeatedPose({seat,legs,blockers,footprints=[]},radius=.033
   }
   return issues;
 }
+
+/**
+ * Natural relaxed seated pose modifier layered on top of `standingPose()` / MoCap idle.
+ * Prevents stiff outward T-pose doll arms and computes exact grounded hip drop.
+ * `hands`: 'lap' (arms tucked inward toward thighs) or 'table' (forearms resting forward).
+ */
+export function seatedIdlePose(basePose, {
+  restHeight = 0.56,
+  seatTop = 0.45,
+  trouserClearance = 0.035,
+  footSpread = 0.23,
+  footZ = 0.31,
+  hands = 'lap',
+  seconds = 0,
+  fatigue = 0.35,
+} = {}) {
+  const drop = Math.max(0.06, restHeight - (seatTop + trouserClearance));
+  const breath = Math.sin(seconds * 1.45) * 0.015;
+  const f = Math.max(0, Math.min(1, fatigue));
+  const relaxedFingers = [0.18, 0.28, 0.32, 0.36, 0.40];
+  const armBase = hands === 'table'
+    ? { raise: 0.18 + breath, out: -0.08, swing: 0.56, bend: 0.68, turn: -0.18, fingers: relaxedFingers }
+    : { raise: -0.16 + breath, out: -0.12, swing: 0.28, bend: 0.66, turn: -0.22, fingers: relaxedFingers };
+  const halfX = footSpread * 0.5;
+  return {
+    ...basePose,
+    drop,
+    tilt: (basePose.tilt ?? 0) + 0.04 + 0.05 * f + breath * 0.45,
+    pitch: (basePose.pitch ?? 0) + 0.05 + 0.04 * f,
+    feet: {
+      L: { x: -halfX, z: footZ - 0.01, lift: 0, pitch: 0 },
+      R: { x: halfX, z: footZ + 0.01, lift: 0, pitch: 0 },
+    },
+    arms: {
+      L: { ...(basePose.arms?.L ?? {}), ...armBase },
+      R: { ...(basePose.arms?.R ?? {}), ...armBase },
+    },
+  };
+}

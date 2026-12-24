@@ -1,6 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createRain, createDustMotes, createLightShaft } from '../engine/vfx-atmosphere.js';
+import { createRain, createDustMotes, createLightShaft, createBokehLights } from '../engine/vfx-atmosphere.js';
+
+test('createBokehLights builds single-draw 50mm bokeh discs tagged sky/vfx', () => {
+  const bokeh = createBokehLights({ count: 20, center: [0, 1.5, -5] });
+  assert.equal(bokeh.mesh.userData.sky, true);
+  assert.equal(bokeh.mesh.userData.vfx, true);
+  assert.equal(bokeh.count, 20);
+  bokeh.update(2.4, { intensity: 0.8 });
+  assert.equal(bokeh.mesh.visible, true);
+  bokeh.update(2.4, { active: false });
+  assert.equal(bokeh.mesh.visible, false);
+  bokeh.dispose();
+});
 
 test('createRain builds streaks + ripples, tags vfx/sky, and updates deterministically', () => {
   const rain = createRain({ count: 60, rippleCount: 16, ripples: true });
