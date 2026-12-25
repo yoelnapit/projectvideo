@@ -57,6 +57,24 @@ export function raniDriver(actor){
   }
   for(const o of actor.meshes)if(o.material.name==='Catchlight')o.visible=blink<.68
   for(const [m,color] of sclera)m.color.copy(color).multiplyScalar(1-.987*smooth(blink,.62,.98))
+  // Budi's original V2 presents three native mouth shapes and two independent optical bones.
+  // This opt-in adapter never modifies other cast, never darkens sclera, and doesn't emulate a missing mood key.
+  if(actor.extras?.rigContract==='budi-v2'){
+   const clamp01=v=>MathUtils.clamp(v,0,1);
+   let [gx,gy]=gaze;
+   if(target){
+    const p=b.head.worldToLocal(target.clone()),center=b.eyeL.position.clone().add(b.eyeR.position).multiplyScalar(.5);
+    const d=p.sub(center);gx=Math.atan2(d.x,d.z)/.18;gy=Math.atan2(d.y,Math.hypot(d.x,d.z))/.14;
+   }else{gx+=face.eyeX??0;gy+=face.eyeY??0}
+   const w=1-smooth(blink,.05,.92);
+   for(const side of ['L','R'])b['eye'+side].rotation.set(-.14*MathUtils.clamp(gy,-1,1)*w,.18*MathUtils.clamp(gx,-1,1)*w,0,'YXZ');
+   for(const id of ['sad','surprised','angry'])express(id,emotion===id&&!face.seal?expressionWeight:0);
+   express('brow_furrow',emotion==='focused'?.42*expressionWeight:0);
+   const [open=0,width=1]=speech??[],jaw=face.seal?0:clamp01(open+.48*(face.jaw??0));
+   const wide=clamp01((width-1)/.4+(face.width??0)),round=clamp01((1-width)/.42+(face.pucker??0));
+   express('mouth_open',jaw*(1-Math.max(wide,round)));
+   express('mouth_wide',jaw*wide);express('mouth_round',jaw*round);
+  }
   express('Blink',blink);express('Smile',smile)
   for(const k of ['L','R']){
    const s=k==='L'?-1:1

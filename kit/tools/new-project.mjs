@@ -16,6 +16,8 @@ const castMap = {
   raka: 'characters/humans/models/Raka.glb',
   ibu: 'characters/humans/models/Ibu.glb',
   ari: 'characters/humans/models/Ari.glb',
+  budi: 'characters/humans/models/Budi-V2.glb',
+  'budi-v2': 'characters/humans/models/Budi-V2.glb',
   reza: 'characters/humans/models/Reza-V9.glb',
   'reza-v9': 'characters/humans/models/Reza-V9.glb',
   'reza-v8': 'characters/humans/models/Reza-V8.glb',

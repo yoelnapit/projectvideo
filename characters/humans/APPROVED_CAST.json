@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "note": "Single source of truth for approved ProjectVideo human GLBs. Always prefer tier 'hero' for Tiredfolks productions. Legacy files are preserved strictly for historical continuity.",
   "hero": [
     {
@@ -22,6 +22,19 @@
       "morphs": 14,
       "pbrImages": 38,
       "notes": "Default Reza. Smoothed brown Detroit cotton duck jacket with back yoke stitch, black tee, Poly Haven washed black denim with 2.8mm hem lip, decimated curls + feathered taper fade, 20 Lengyel tangents."
+    }
+,
+    {
+      "alias": "budi",
+      "file": "characters/humans/models/Budi-V2.glb",
+      "sizeMB": 46.37,
+      "tris": 99904,
+      "bones": 64,
+      "morphs": 12,
+      "pbrImages": 27,
+      "channel": "tiredfolks",
+      "sha256": "e4a8400c469b371f5da8fec1fc9fb90580e674dab6e7491aadeb21431884cdc8",
+      "notes": "Additional Tiredfolks hero; not a replacement for Bento. Budi V2 signed-off closed smile and independent eyelids. Adapted Three.js neutral axes with 62 source joints + 2 weighted brows, original 10 morphs + Blink/Smile engine aliases. Clothing PBR embedded. Source blend retained."
     }
   ],
   "supporting": [

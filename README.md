@@ -1,5 +1,17 @@
 # ProjectVideo (3D Blender + Three.js Cartoon & 3D Anime Studio)
 
+## Instalasi dari GitHub
+
+Branch master menyimpan engine, skill, runtime Three.js, data gerak dan metadata pemeran. Proyek produksi, model, audio dan hasil render tetap lokal. Simpan cadangan aset secara terpisah. Gunakan Node.js 22, Python 3 dan FFmpeg. Render web memerlukan Playwright dan Chromium atau Chrome.
+
+```sh
+node setup.mjs
+node kit/tools/prepare.mjs .cache/smoke/web
+node --test kit/tools/anime-look.test.mjs
+```
+
+Setup memasang runtime dan skill workspace tanpa menimpa file lokal yang sudah ada. Sumber skill ada di `skills/projectvideo/`. Untuk produksi, sediakan GLB di `characters/humans/models/` dan `characters/pets/models/` sesuai pemeran. Tes dengan aset memerlukan berkas lokal tersebut.
+
 Standalone workspace untuk produksi video 3D vertikal/horizontal memakai karakter `.glb` buatan **Blender 5.1**, lingkungan/properti prosedural **Three.js** (`kit/`), dan skill `projectvideo`.
 
 ## Prinsip Kerja (Konsistensi & Hemat Token)

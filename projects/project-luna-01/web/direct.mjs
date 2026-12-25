@@ -1,3 +1,0 @@
-export const cuts=[
-[0,'window'],[4.6,'sigh'],[8.1,'jam'],[9.06,'driver'],[9.96,'office'],[11.55,'late'],[13.55,'paid'],[15.87,'bills'],[17.48,'broke'],[18.52,'rent'],[21.36,'rent2'],[23.04,'frown'],[24.76,'flights'],[27.86,'close'],[29.55,'window'],[32.4,'moon'],[35.86,'idea'],[39.54,'landing'],[42.49,'bed'],[44.96,'kitchen'],[46.53,'earth'],[48.9,'village'],[55.32,'cup'],[56.67,'walk'],[57.62,'sketch'],[60.22,'compare'],[62.18,'puzzled'],[64.15,'tidy'],[66.99,'study'],[69.71,'open'],[72.1,'clutter'],[73.4,'proud'],[75.7,'rack'],[79.37,'oops'],[80.6,'rescue'],[82.32,'sky'],[84.24,'title'],[86,'end']]
-

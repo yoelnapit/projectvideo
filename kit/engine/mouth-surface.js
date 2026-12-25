@@ -1,6 +1,35 @@
-import {MathUtils as M} from './lib/three.module.js'
+import {MathUtils as M,Vector3} from './lib/three.module.js'
 const installed=new WeakMap(),checks=new WeakMap()
+// Paired duplicate positions are the real cut edges of Budi's closed lip seam.
+// Find them in bind space once by their opposing A-viseme deltas, then always measure the deformed surface in head space.
+const nativeLips=new WeakMap();
+export function nativeMouthWitnesses(actor){
+ if(actor.extras?.rigContract!=='budi-v2')return null;
+ if(nativeLips.has(actor))return nativeLips.get(actor);
+ const mesh=actor.meshes.find(m=>/continuous sculpt/i.test(m.material?.name)&&m.morphTargetDictionary?.mouth_open!=null);
+ if(!mesh)throw Error('Budi native lip surface missing');
+ const pos=mesh.geometry.attributes.position,delta=mesh.geometry.morphAttributes.position[mesh.morphTargetDictionary.mouth_open],pairs=new Map();
+ for(let i=0;i<pos.count;i++){
+  const x=pos.getX(i),y=pos.getY(i),z=pos.getZ(i);
+  if(Math.abs(x)>.044||y<1.31||y>1.354||z<.1)continue;
+  const id=[x,y,z].map(t=>Math.round(t*1e6)).join('/'),d=delta.getY(i);
+  if(!pairs.has(id))pairs.set(id,{lo:i,hi:i,x,low:d,high:d});
+  const p=pairs.get(id);if(d<p.low){p.lo=i;p.low=d}if(d>p.high){p.hi=i;p.high=d}
+ }
+ const all=[...pairs.values()].filter(p=>p.high-p.low>.009);
+ if(all.length<7)throw Error('Budi has fewer than seven signed lip seam witnesses');
+ const rows=[-.032,-.022,-.011,0,.011,.022,.032].map(x=>all.reduce((a,b)=>Math.abs(a.x-x)<=Math.abs(b.x-x)?a:b));
+ if(new Set(rows.map(p=>p.lo)).size!==7)throw Error('Budi lip witnesses not independent');
+ const h=actor.bones.head,pt=new Vector3(),world=(i)=>h.worldToLocal(mesh.localToWorld(mesh.getVertexPosition(i,pt))).y;
+ const out={mesh,rows,gaps(){actor.root.updateMatrixWorld(true);return rows.map(p=>world(p.hi)-world(p.lo))}};
+ nativeLips.set(actor,out);return out;
+}
 export function inspectMouth(actor){
+ if(actor.extras?.rigContract==='budi-v2'){
+  const gaps=nativeMouthWitnesses(actor).gaps();
+  if(gaps.some(v=>!Number.isFinite(v)||v<-.00035||v>.049))return ['Budi native lip edges crossed or exceeded aperture: '+gaps.join(',')];
+  return [];
+ }
  return checks.get(actor)?.()??[]
 }
 

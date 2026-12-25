@@ -286,14 +286,15 @@ export function wrapAngles(length,diameter,curl,thumb=false){
 export function articulateHands(actor){
  if(cache.has(actor))return cache.get(actor)
  const b=actor.bones,sk=actor.meshes.find(m=>m.skeleton)?.skeleton
- if(sk&&sk.bones.length===47&&actor.morphs.has('TiredEyes')&&digits.every(name=>['L','R'].every(side=>b[name+side]&&b[name+'Middle'+side]&&b[name+'Distal'+side]))){
+ const budi=actor.extras?.rigContract==='budi-v2';
+ if(sk&&((sk.bones.length===47&&actor.morphs.has('TiredEyes'))||(budi&&sk.bones.length===64))&&digits.every(name=>['L','R'].every(side=>b[name+side]&&b[name+'Middle'+side]&&b[name+'Distal'+side]))){
   const hands={L:[],R:[]},meshes={},lengths={};
   for(const side of ['L','R'])for(const name of digits){
    const mid=b[name+'Middle'+side],tip=b[name+'Distal'+side];
    lengths[name+side]=mid.position.length()+tip.position.length()*1.75;
   }
   for(const mesh of actor.meshes){
-   if(!mesh.skeleton||mesh.material.name!=='SoftPeach')continue;
+   if(!mesh.skeleton||mesh.material.name!==(budi?'BudiHandSkin':'SoftPeach'))continue;
    const ids=mesh.geometry.attributes.skinIndex,weights=mesh.geometry.attributes.skinWeight,groups=mesh.skeleton.bones.map(bone=>{
     const side=bone.name.slice(-1),f=digits.findIndex(d=>bone.name.startsWith(d));return f>=0&&hands[side]?{side,f}:null;
    });
